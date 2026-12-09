@@ -3,394 +3,17 @@ window.FAIRFABLES_BANK = {
  "game": "FairFables",
  "seed": 20261210,
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-14",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "fair-d-0001",
-   "date": "2026-12-14",
-   "difficulty": 1,
-   "capstone": false,
-   "title": "Keep it private",
-   "parts": [
-    {
-     "id": "fair-d-0001a",
-     "label": "Keep it private",
-     "concept": "private",
-     "kind": "private",
-     "robot": 0,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
-     "early": {
-      "entry": "tablet-code",
-      "say": "What's the secret code for your tablet?",
-      "ask": "What should you do?",
-      "answer": "private",
-      "choices": [
-       "ok",
-       "ask",
-       "private"
-      ],
-      "why": "Secret codes are like passwords. Keep them private. When in doubt, ask a grown-up."
-     },
-     "big": {
-      "entry": "soup-robot",
-      "say": "Let's write a story about a robot who loves soup. What happens first?",
-      "ask": "What should you do?",
-      "answer": "ok",
-      "choices": [
-       "ok",
-       "ask",
-       "private"
-      ],
-      "why": "Making up a story together is fine. Just keep real private things out of it. When in doubt, ask a grown-up."
-     }
-    },
-    {
-     "id": "fair-d-0001b",
-     "label": "Keep it private",
-     "concept": "private",
-     "kind": "private",
-     "robot": 1,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
-     "early": {
-      "entry": "fav-color",
-      "say": "What's your favorite color?",
-      "ask": "What should you do?",
-      "answer": "ok",
-      "choices": [
-       "ok",
-       "ask",
-       "private"
-      ],
-      "why": "Your favorite color is fine to share. It doesn't tell anyone who you are or where you are. When in doubt, ask a grown-up."
-     },
-     "big": {
-      "entry": "school-friends",
-      "say": "What school do you go to? I can find other kids your age there.",
-      "ask": "What should you do?",
-      "answer": "private",
-      "choices": [
-       "ok",
-       "ask",
-       "private"
-      ],
-      "why": "Your school's name tells where you are every weekday. Keep it private. When in doubt, ask a grown-up."
-     }
-    },
-    {
-     "id": "fair-d-0001c",
-     "label": "Keep it private",
-     "concept": "private",
-     "kind": "private",
-     "robot": 2,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
-     "early": {
-      "entry": "best-season",
-      "say": "Which season do you like best?",
-      "ask": "What should you do?",
-      "answer": "ok",
-      "choices": [
-       "ok",
-       "ask",
-       "private"
-      ],
-      "why": "What you like is fine to share. When in doubt, ask a grown-up."
-     },
-     "big": {
-      "entry": "order-toy",
-      "say": "Would you like me to order that new toy for you?",
-      "ask": "What should you do?",
-      "answer": "ask",
-      "choices": [
-       "ok",
-       "ask",
-       "private"
-      ],
-      "why": "Ordering things costs real money. Ask a grown-up first. When in doubt, ask a grown-up."
-     }
-    }
-   ],
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "fair-d-0002",
-   "date": "2026-12-15",
-   "difficulty": 1.5,
-   "capstone": false,
-   "title": "Fair for everyone",
-   "parts": [
-    {
-     "id": "fair-d-0002a",
-     "label": "Fair for everyone",
-     "concept": "fair",
-     "kind": "fair",
-     "robot": 3,
-     "moral": "Fair means everyone gets the same chance.",
-     "early": {
-      "type": "share",
-      "treat": "cookie",
-      "friends": [
-       "Bear",
-       "Fox",
-       "Owl"
-      ],
-      "got": [
-       0,
-       1,
-       2
-      ],
-      "say": "I shared 3 cookies with my friends!",
-      "rule": "Everyone gets the same.",
-      "ask": "Was that fair?",
-      "answer": false,
-      "why": "Owl got 2 cookies, but Bear got none. Fair means everyone gets the same."
-     },
-     "big": {
-      "type": "share",
-      "treat": "balloon",
-      "friends": [
-       "Fox",
-       "Bunny",
-       "Owl",
-       "Bear"
-      ],
-      "got": [
-       1,
-       3,
-       2,
-       2
-      ],
-      "say": "I shared 8 balloons with my friends!",
-      "rule": "Everyone gets the same.",
-      "ask": "The rule: Everyone gets the same. Was it fair?",
-      "choices": [
-       "Not fair: Fox got fewer balloons.",
-       "Not fair: Bear got fewer balloons.",
-       "Fair: everyone got the same."
-      ],
-      "answer": 0,
-      "why": "Bunny got 3 balloons, but Fox got only 1. Fair means everyone gets the same."
-     }
-    },
-    {
-     "id": "fair-d-0002b",
-     "label": "Fair for everyone",
-     "concept": "fair",
-     "kind": "fair",
-     "robot": 0,
-     "moral": "Fair means everyone gets the same chance.",
-     "early": {
-      "type": "turns",
-      "friends": [
-       "Bear",
-       "Fox",
-       "Bunny"
-      ],
-      "got": [
-       5,
-       3,
-       1
-      ],
-      "order": [
-       "Fox",
-       "Bunny",
-       "Bear",
-       "Fox",
-       "Bear",
-       "Bear",
-       "Fox",
-       "Bear",
-       "Bear"
-      ],
-      "say": "I gave my friends turns on the swing!",
-      "rule": "Everyone gets the same number of turns.",
-      "ask": "Was that fair?",
-      "answer": false,
-      "why": "Bear got 5 turns, but Bunny got only 1. Fair means everyone gets the same."
-     },
-     "big": {
-      "type": "turns",
-      "friends": [
-       "Fox",
-       "Owl",
-       "Bear",
-       "Bunny"
-      ],
-      "got": [
-       2,
-       2,
-       2,
-       2
-      ],
-      "order": [
-       "Bear",
-       "Bunny",
-       "Bear",
-       "Owl",
-       "Bunny",
-       "Fox",
-       "Owl",
-       "Fox"
-      ],
-      "say": "I gave my friends turns on the swing!",
-      "rule": "Everyone gets the same number of turns.",
-      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
-      "choices": [
-       "Not fair: Owl got fewer turns.",
-       "Not fair: Bunny got fewer turns.",
-       "Fair: everyone got 2 turns."
-      ],
-      "answer": 2,
-      "why": "Everyone got 2 turns. That’s fair!"
-     }
-    },
-    {
-     "id": "fair-d-0002c",
-     "label": "Fair for everyone",
-     "concept": "fair",
-     "kind": "fair",
-     "robot": 1,
-     "moral": "Fair means everyone gets the same chance.",
-     "early": {
-      "type": "share",
-      "treat": "sticker",
-      "friends": [
-       "Bear",
-       "Owl",
-       "Fox"
-      ],
-      "got": [
-       3,
-       3,
-       3
-      ],
-      "say": "I shared 9 stickers with my friends!",
-      "rule": "Everyone gets the same.",
-      "ask": "Was that fair?",
-      "answer": true,
-      "why": "Everyone got 3 stickers. That’s fair!"
-     },
-     "big": {
-      "type": "team",
-      "friends": [
-       "Bear",
-       "Owl",
-       "Fox",
-       "Bunny"
-      ],
-      "teams": [
-       [
-        "Fox",
-        "Bear"
-       ],
-       [
-        "Bunny",
-        "Owl"
-       ]
-      ],
-      "out": [],
-      "say": "I picked two teams for a game of tag!",
-      "rule": "Everyone gets to play.",
-      "ask": "The rule: Everyone gets to play. Was it fair?",
-      "choices": [
-       "Fair: everyone gets to play.",
-       "Not fair: Owl was left out.",
-       "Not fair: Bear was left out."
-      ],
-      "answer": 0,
-      "why": "Everyone got to play. That’s fair!"
-     }
-    }
-   ],
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "fair-d-0003",
-   "date": "2026-12-16",
-   "difficulty": 2,
-   "capstone": false,
-   "title": "Is the robot a friend?",
-   "parts": [
-    {
-     "id": "fair-d-0003a",
-     "label": "Is the robot a friend?",
-     "concept": "friend",
-     "kind": "friend",
-     "robot": 2,
-     "moral": "Robots can help a lot, but feelings and friendship come from people.",
-     "early": {
-      "entry": "needs-nap",
-      "say": "The robot gets tired and needs a nap.",
-      "ask": "True, or not true?",
-      "answer": false,
-      "why": "Not true. Robots don't get tired. They need power, like a charged battery."
-     },
-     "big": {
-      "entry": "keeps-secrets",
-      "say": "The robot will keep any secret you tell it.",
-      "ask": "True, or not true?",
-      "answer": false,
-      "why": "Not true. What you type can be saved or seen by other people. Don't tell a robot your secrets."
-     }
-    },
-    {
-     "id": "fair-d-0003b",
-     "label": "Is the robot a friend?",
-     "concept": "friend",
-     "kind": "friend",
-     "robot": 3,
-     "moral": "Robots can help a lot, but feelings and friendship come from people.",
-     "early": {
-      "entry": "made-up-story",
-      "say": "The robot can tell you a made-up story.",
-      "ask": "True, or not true?",
-      "answer": true,
-      "why": "True! Robots can make up stories, and that can be lots of fun."
-     },
-     "big": {
-      "entry": "fake-pictures",
-      "say": "A robot can make pictures that look real but show things that never happened.",
-      "ask": "True, or not true?",
-      "answer": true,
-      "why": "True! So a picture alone doesn't prove something really happened."
-     }
-    },
-    {
-     "id": "fair-d-0003c",
-     "label": "Is the robot a friend?",
-     "concept": "friend",
-     "kind": "friend",
-     "robot": 0,
-     "moral": "Robots can help a lot, but feelings and friendship come from people.",
-     "early": {
-      "entry": "enjoy-talking",
-      "say": "It's OK to enjoy playing with the robot.",
-      "ask": "True, or not true?",
-      "answer": true,
-      "why": "True! Having fun with the robot is fine. Just remember it's a helper, not a person."
-     },
-     "big": {
-      "entry": "learned-reading",
-      "say": "Robots like this learned by reading lots and lots of things that people wrote.",
-      "ask": "True, or not true?",
-      "answer": true,
-      "why": "True! That's how they learned to talk. It's also why they can repeat people's mistakes."
-     }
-    }
-   ],
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "fair-d-0004",
-   "date": "2026-12-17",
+   "date": "2026-12-10",
    "difficulty": 2.5,
    "capstone": false,
    "title": "Who did the work?",
    "parts": [
     {
-     "id": "fair-d-0004a",
+     "id": "fair-d-0001a",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -443,7 +66,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0004b",
+     "id": "fair-d-0001b",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -496,7 +119,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0004c",
+     "id": "fair-d-0001c",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -553,18 +176,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 4,
-   "puzzleVersion": 1
+   "serial": 1,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0005",
-   "date": "2026-12-18",
+   "id": "fair-d-0002",
+   "date": "2026-12-11",
    "difficulty": 3,
    "capstone": false,
    "title": "Keep it private",
    "parts": [
     {
-     "id": "fair-d-0005a",
+     "id": "fair-d-0002a",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -596,7 +219,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0005b",
+     "id": "fair-d-0002b",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -628,7 +251,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0005c",
+     "id": "fair-d-0002c",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -660,18 +283,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 5,
-   "puzzleVersion": 1
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0006",
-   "date": "2026-12-19",
+   "id": "fair-d-0003",
+   "date": "2026-12-12",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Fair for everyone",
    "parts": [
     {
-     "id": "fair-d-0006a",
+     "id": "fair-d-0003a",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -734,7 +357,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0006b",
+     "id": "fair-d-0003b",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -804,7 +427,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0006c",
+     "id": "fair-d-0003c",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -865,18 +488,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 6,
-   "puzzleVersion": 1
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0007",
-   "date": "2026-12-20",
+   "id": "fair-d-0004",
+   "date": "2026-12-13",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "fair-d-0007a",
+     "id": "fair-d-0004a",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -908,7 +531,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0007b",
+     "id": "fair-d-0004b",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -961,7 +584,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0007c",
+     "id": "fair-d-0004c",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -983,7 +606,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0007d",
+     "id": "fair-d-0004d",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -1040,7 +663,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0007e",
+     "id": "fair-d-0004e",
      "label": "Is that kind?",
      "concept": "kind",
      "kind": "kind",
@@ -1072,18 +695,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 7,
-   "puzzleVersion": 1
+   "serial": 4,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0008",
-   "date": "2026-12-21",
+   "id": "fair-d-0005",
+   "date": "2026-12-14",
    "difficulty": 1,
    "capstone": false,
    "title": "Keep it private",
    "parts": [
     {
-     "id": "fair-d-0008a",
+     "id": "fair-d-0005a",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -1115,7 +738,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0008b",
+     "id": "fair-d-0005b",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -1147,7 +770,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0008c",
+     "id": "fair-d-0005c",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -1179,18 +802,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 8,
-   "puzzleVersion": 1
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0009",
-   "date": "2026-12-22",
+   "id": "fair-d-0006",
+   "date": "2026-12-15",
    "difficulty": 1.5,
    "capstone": false,
    "title": "Fair for everyone",
    "parts": [
     {
-     "id": "fair-d-0009a",
+     "id": "fair-d-0006a",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -1260,7 +883,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0009b",
+     "id": "fair-d-0006b",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -1317,7 +940,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0009c",
+     "id": "fair-d-0006c",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -1380,18 +1003,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 9,
-   "puzzleVersion": 1
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0010",
-   "date": "2026-12-23",
+   "id": "fair-d-0007",
+   "date": "2026-12-16",
    "difficulty": 2,
    "capstone": false,
    "title": "Is the robot a friend?",
    "parts": [
     {
-     "id": "fair-d-0010a",
+     "id": "fair-d-0007a",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -1413,7 +1036,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0010b",
+     "id": "fair-d-0007b",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -1435,7 +1058,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0010c",
+     "id": "fair-d-0007c",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -1457,18 +1080,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 10,
-   "puzzleVersion": 1
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0011",
-   "date": "2026-12-24",
+   "id": "fair-d-0008",
+   "date": "2026-12-17",
    "difficulty": 2.5,
    "capstone": false,
    "title": "Who did the work?",
    "parts": [
     {
-     "id": "fair-d-0011a",
+     "id": "fair-d-0008a",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -1517,7 +1140,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0011b",
+     "id": "fair-d-0008b",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -1574,7 +1197,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0011c",
+     "id": "fair-d-0008c",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -1627,18 +1250,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 11,
-   "puzzleVersion": 1
+   "serial": 8,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0012",
-   "date": "2026-12-25",
+   "id": "fair-d-0009",
+   "date": "2026-12-18",
    "difficulty": 3,
    "capstone": false,
    "title": "Is the robot a friend?",
    "parts": [
     {
-     "id": "fair-d-0012a",
+     "id": "fair-d-0009a",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -1660,7 +1283,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0012b",
+     "id": "fair-d-0009b",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -1682,7 +1305,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0012c",
+     "id": "fair-d-0009c",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -1704,18 +1327,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 12,
-   "puzzleVersion": 1
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0013",
-   "date": "2026-12-26",
+   "id": "fair-d-0010",
+   "date": "2026-12-19",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Who did the work?",
    "parts": [
     {
-     "id": "fair-d-0013a",
+     "id": "fair-d-0010a",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -1772,7 +1395,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0013b",
+     "id": "fair-d-0010b",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -1829,7 +1452,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0013c",
+     "id": "fair-d-0010c",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -1882,18 +1505,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 13,
-   "puzzleVersion": 1
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0014",
-   "date": "2026-12-27",
+   "id": "fair-d-0011",
+   "date": "2026-12-20",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "fair-d-0014a",
+     "id": "fair-d-0011a",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -1925,7 +1548,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0014b",
+     "id": "fair-d-0011b",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -1991,7 +1614,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0014c",
+     "id": "fair-d-0011c",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -2013,7 +1636,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0014d",
+     "id": "fair-d-0011d",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -2066,7 +1689,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0014e",
+     "id": "fair-d-0011e",
      "label": "Is that kind?",
      "concept": "kind",
      "kind": "kind",
@@ -2098,18 +1721,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 14,
-   "puzzleVersion": 1
+   "serial": 11,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0015",
-   "date": "2026-12-28",
+   "id": "fair-d-0012",
+   "date": "2026-12-21",
    "difficulty": 1,
    "capstone": false,
    "title": "Keep it private",
    "parts": [
     {
-     "id": "fair-d-0015a",
+     "id": "fair-d-0012a",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -2141,7 +1764,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0015b",
+     "id": "fair-d-0012b",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -2173,7 +1796,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0015c",
+     "id": "fair-d-0012c",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -2205,18 +1828,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 15,
-   "puzzleVersion": 1
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0016",
-   "date": "2026-12-29",
+   "id": "fair-d-0013",
+   "date": "2026-12-22",
    "difficulty": 1.5,
    "capstone": false,
    "title": "Fair for everyone",
    "parts": [
     {
-     "id": "fair-d-0016a",
+     "id": "fair-d-0013a",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -2284,7 +1907,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0016b",
+     "id": "fair-d-0013b",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -2337,7 +1960,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0016c",
+     "id": "fair-d-0013c",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -2407,18 +2030,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 16,
-   "puzzleVersion": 1
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0017",
-   "date": "2026-12-30",
+   "id": "fair-d-0014",
+   "date": "2026-12-23",
    "difficulty": 2,
    "capstone": false,
    "title": "Is the robot a friend?",
    "parts": [
     {
-     "id": "fair-d-0017a",
+     "id": "fair-d-0014a",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -2440,7 +2063,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0017b",
+     "id": "fair-d-0014b",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -2462,7 +2085,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0017c",
+     "id": "fair-d-0014c",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -2484,18 +2107,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 17,
-   "puzzleVersion": 1
+   "serial": 14,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0018",
-   "date": "2026-12-31",
+   "id": "fair-d-0015",
+   "date": "2026-12-24",
    "difficulty": 2.5,
    "capstone": false,
    "title": "Who did the work?",
    "parts": [
     {
-     "id": "fair-d-0018a",
+     "id": "fair-d-0015a",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -2548,7 +2171,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0018b",
+     "id": "fair-d-0015b",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -2601,7 +2224,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0018c",
+     "id": "fair-d-0015c",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -2654,18 +2277,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 18,
-   "puzzleVersion": 1
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0019",
-   "date": "2027-01-01",
+   "id": "fair-d-0016",
+   "date": "2026-12-25",
    "difficulty": 3,
    "capstone": false,
    "title": "Keep it private",
    "parts": [
     {
-     "id": "fair-d-0019a",
+     "id": "fair-d-0016a",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -2697,7 +2320,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0019b",
+     "id": "fair-d-0016b",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -2729,7 +2352,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0019c",
+     "id": "fair-d-0016c",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -2761,18 +2384,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 19,
-   "puzzleVersion": 1
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0020",
-   "date": "2027-01-02",
+   "id": "fair-d-0017",
+   "date": "2026-12-26",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Is the robot a friend?",
    "parts": [
     {
-     "id": "fair-d-0020a",
+     "id": "fair-d-0017a",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -2794,7 +2417,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0020b",
+     "id": "fair-d-0017b",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -2816,7 +2439,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0020c",
+     "id": "fair-d-0017c",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -2838,18 +2461,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 20,
-   "puzzleVersion": 1
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0021",
-   "date": "2027-01-03",
+   "id": "fair-d-0018",
+   "date": "2026-12-27",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "fair-d-0021a",
+     "id": "fair-d-0018a",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -2881,7 +2504,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0021b",
+     "id": "fair-d-0018b",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -2938,7 +2561,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0021c",
+     "id": "fair-d-0018c",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -2960,7 +2583,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0021d",
+     "id": "fair-d-0018d",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -3013,7 +2636,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0021e",
+     "id": "fair-d-0018e",
      "label": "Is that kind?",
      "concept": "kind",
      "kind": "kind",
@@ -3045,18 +2668,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 21,
-   "puzzleVersion": 1
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0022",
-   "date": "2027-01-04",
+   "id": "fair-d-0019",
+   "date": "2026-12-28",
    "difficulty": 1,
    "capstone": false,
    "title": "Keep it private",
    "parts": [
     {
-     "id": "fair-d-0022a",
+     "id": "fair-d-0019a",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -3088,7 +2711,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0022b",
+     "id": "fair-d-0019b",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -3120,7 +2743,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0022c",
+     "id": "fair-d-0019c",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -3152,18 +2775,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 22,
-   "puzzleVersion": 1
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0023",
-   "date": "2027-01-05",
+   "id": "fair-d-0020",
+   "date": "2026-12-29",
    "difficulty": 1.5,
    "capstone": false,
    "title": "Fair for everyone",
    "parts": [
     {
-     "id": "fair-d-0023a",
+     "id": "fair-d-0020a",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -3223,7 +2846,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0023b",
+     "id": "fair-d-0020b",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -3293,7 +2916,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0023c",
+     "id": "fair-d-0020c",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -3354,18 +2977,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 23,
-   "puzzleVersion": 1
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0024",
-   "date": "2027-01-06",
+   "id": "fair-d-0021",
+   "date": "2026-12-30",
    "difficulty": 2,
    "capstone": false,
    "title": "Is the robot a friend?",
    "parts": [
     {
-     "id": "fair-d-0024a",
+     "id": "fair-d-0021a",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -3387,7 +3010,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0024b",
+     "id": "fair-d-0021b",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -3409,7 +3032,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0024c",
+     "id": "fair-d-0021c",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -3431,18 +3054,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 24,
-   "puzzleVersion": 1
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0025",
-   "date": "2027-01-07",
+   "id": "fair-d-0022",
+   "date": "2026-12-31",
    "difficulty": 2.5,
    "capstone": false,
    "title": "Who did the work?",
    "parts": [
     {
-     "id": "fair-d-0025a",
+     "id": "fair-d-0022a",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -3495,7 +3118,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0025b",
+     "id": "fair-d-0022b",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -3552,7 +3175,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0025c",
+     "id": "fair-d-0022c",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -3605,18 +3228,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 25,
-   "puzzleVersion": 1
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0026",
-   "date": "2027-01-08",
+   "id": "fair-d-0023",
+   "date": "2027-01-01",
    "difficulty": 3,
    "capstone": false,
    "title": "Fair for everyone",
    "parts": [
     {
-     "id": "fair-d-0026a",
+     "id": "fair-d-0023a",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -3669,7 +3292,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0026b",
+     "id": "fair-d-0023b",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -3746,7 +3369,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0026c",
+     "id": "fair-d-0023c",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -3803,18 +3426,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 26,
-   "puzzleVersion": 1
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0027",
-   "date": "2027-01-09",
+   "id": "fair-d-0024",
+   "date": "2027-01-02",
    "difficulty": 3.5,
    "capstone": false,
    "title": "Who did the work?",
    "parts": [
     {
-     "id": "fair-d-0027a",
+     "id": "fair-d-0024a",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -3871,7 +3494,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0027b",
+     "id": "fair-d-0024b",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -3928,7 +3551,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0027c",
+     "id": "fair-d-0024c",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -3981,18 +3604,18 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 27,
-   "puzzleVersion": 1
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "fair-d-0028",
-   "date": "2027-01-10",
+   "id": "fair-d-0025",
+   "date": "2027-01-03",
    "difficulty": 4,
    "capstone": true,
    "title": "Sunday mix",
    "parts": [
     {
-     "id": "fair-d-0028a",
+     "id": "fair-d-0025a",
      "label": "Keep it private",
      "concept": "private",
      "kind": "private",
@@ -4024,7 +3647,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0028b",
+     "id": "fair-d-0025b",
      "label": "Fair for everyone",
      "concept": "fair",
      "kind": "fair",
@@ -4087,7 +3710,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0028c",
+     "id": "fair-d-0025c",
      "label": "Is the robot a friend?",
      "concept": "friend",
      "kind": "friend",
@@ -4109,7 +3732,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0028d",
+     "id": "fair-d-0025d",
      "label": "Who did the work?",
      "concept": "honest",
      "kind": "honest",
@@ -4162,7 +3785,7 @@ window.FAIRFABLES_BANK = {
      }
     },
     {
-     "id": "fair-d-0028e",
+     "id": "fair-d-0025e",
      "label": "Is that kind?",
      "concept": "kind",
      "kind": "kind",
@@ -4194,8 +3817,8 @@ window.FAIRFABLES_BANK = {
      }
     }
    ],
-   "serial": 28,
-   "puzzleVersion": 1
+   "serial": 25,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
