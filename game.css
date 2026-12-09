@@ -1,0 +1,32 @@
+/* FairFables: the boards (friends and their shares, turns, teams, who did each part). The shared
+   kids styles (fables-core/kids/kids.css) do the rest. © 2026 Michael A. Heroux. MIT License. */
+
+.fair-note { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 4px 0 6px; font: 700 1rem/1.3 var(--kid-font); }
+.fair-swing { width: 36px; }
+.fair-friend { display: inline-flex; flex-direction: column; align-items: center; width: 64px; }
+.fair-friend .kids-svg { width: 56px; height: 56px; }
+.fair-name { font: 700 0.9rem/1.2 var(--kid-font); }
+
+/* Shares: a pile above each friend */
+.fair-share { display: flex; justify-content: center; align-items: flex-end; gap: 6px; }
+.fair-col { flex: 0 1 96px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 2px; border-radius: 16px; background: var(--kid-card); }
+.fair-pile { display: flex; flex-wrap: wrap-reverse; justify-content: center; width: 100%; max-width: 64px; min-height: 28px; gap: 2px; }
+.fair-pile .kids-svg { width: 28px; height: 28px; }
+.fair-none { font: 600 0.9rem/30px var(--kid-font); color: var(--kid-ink); opacity: 0.75; }
+
+/* Turns on the swing */
+.fair-turns { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; margin: 0; padding: 0; list-style: none; counter-reset: turn; }
+.fair-turns li { counter-increment: turn; position: relative; }
+.fair-turns li::before { content: counter(turn); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: #ffc94a; color: #22324f; font: 700 0.8rem/1 var(--kid-font); }
+
+/* Teams */
+.fair-teams { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.fair-team { padding: 6px 10px; border: 3px solid var(--kid-line); border-radius: 16px; background: var(--kid-card); text-align: center; font-family: var(--kid-font); }
+.fair-team.out { border-style: dashed; }
+.fair-row { display: flex; justify-content: center; gap: 4px; }
+
+/* Who did the work? */
+.fair-parts { margin: 0 auto 6px; padding: 0; max-width: 520px; list-style: none; }
+.fair-parts li { display: flex; align-items: center; gap: 10px; margin: 6px 0; padding: 6px 10px; border-radius: 14px; background: var(--kid-card); font: 600 1.1rem/1.3 var(--kid-font); }
+.fair-parts .kids-svg { flex: none; width: 40px; height: 40px; }
+.kids-answers.list .kids-answer { justify-content: flex-start; text-align: left; }

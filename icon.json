@@ -1,0 +1,18 @@
+{
+  "color": "#6d4c41",
+  "accent": "#f472b6",
+  "out": "icons",
+  "alt": "FairFables icon: a friendly robot face holding a heart",
+  "symbol": [
+    { "rect": [0.48, 0.16, 0.04, 0.1], "fill": "paper" },
+    { "circle": [0.5, 0.15, 0.04], "fill": "accent" },
+    { "rect": [0.26, 0.25, 0.48, 0.36], "fill": "paper" },
+    { "circle": [0.4, 0.41, 0.045], "fill": "soft" },
+    { "circle": [0.6, 0.41, 0.045], "fill": "soft" },
+    { "rect": [0.42, 0.51, 0.16, 0.035], "fill": "soft" },
+    { "rect": [0.32, 0.64, 0.36, 0.24], "fill": "paper" },
+    { "circle": [0.44, 0.71, 0.07], "fill": "accent" },
+    { "circle": [0.56, 0.71, 0.07], "fill": "accent" },
+    { "poly": [[0.375, 0.73], [0.625, 0.73], [0.5, 0.86]], "fill": "accent" }
+  ]
+}
