@@ -1,7 +1,7 @@
 {
   "about": "Is the robot a friend? Gentle statements about what robots can and can't do. The child taps True or Not true. The explanations are kind: it's fine to like the robot, and no child should feel silly for thinking it has feelings.",
-  "review": "draft",
-  "reviewed_by": null,
+  "review": "reviewed",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08",
   "answers": { "true": "True", "false": "Not true" },
   "statements": [
     { "id": "rhymes", "level": "early", "text": "The robot can help you find words that rhyme.", "true": true,

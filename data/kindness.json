@@ -1,7 +1,7 @@
 {
   "about": "Is that kind? Someone asks the robot to help with something. The child taps Kind, Not kind, or Ask a grown-up. Every request points to one rule, and the answer always comes from that rule.",
-  "review": "draft",
-  "reviewed_by": null,
+  "review": "reviewed",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08",
   "answers": { "kind": "Kind", "not-kind": "Not kind", "ask": "Ask a grown-up" },
   "rules": [
     { "id": "helps", "answer": "kind", "label": "It helps someone or makes them feel good" },

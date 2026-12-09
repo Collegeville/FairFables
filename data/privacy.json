@@ -1,7 +1,7 @@
 {
   "about": "Keep it private. The robot asks for something and the child taps OK to tell, Ask a grown-up first, or Keep it private. Every question points to one rule, and the answer always comes from that rule, never from the question itself. The explanation always ends with the closing line.",
-  "review": "draft",
-  "reviewed_by": null,
+  "review": "reviewed",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08",
   "answers": {
     "ok": "OK to tell",
     "ask": "Ask a grown-up first",

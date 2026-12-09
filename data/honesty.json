@@ -1,7 +1,7 @@
 {
   "about": "Who did the work? A short story says who did each part of something a child made: the child, or the robot. The child picks the honest way to say it. The right answer is worked out from the story, never marked by hand: 'all-child' is honest only if the child did every part, 'all-robot' only if the robot did every part, 'both' only if each did at least one part, and a 'parts' claim only if it names exactly who did each part.",
-  "review": "draft",
-  "reviewed_by": null,
+  "review": "reviewed",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08",
   "stories": [
     { "id": "cat-colors", "level": "early", "maker": "Mia", "thing": "a picture",
       "parts": [ { "did": "drew the cat", "who": "child" }, { "did": "picked the colors", "who": "robot" } ],
