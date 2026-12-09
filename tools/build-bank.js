@@ -26,6 +26,9 @@ const SEED = 20261210;
 const FIRST_MONDAY = '2026-12-07'; // the Monday of the launch week; rounds are laid out from here
 const LAUNCH_DAY = '2026-12-10'; // the first daily round (Mike moved it up from 2026-12-14); never change it once played
 const WEEKS = 4;
+// Rounds laid out before launch day are held, not dropped: they keep their weekday and are played in
+// the week after the launch bank (LAUNCH_WEEKS weeks). Weeks added later go after that week.
+const LAUNCH_WEEKS = 4;
 const UNLIMITED_PER_LEVEL = 50;
 const USES = 2; // how many times one table entry may come up in the bank, per level
 const LEVELS = ['early', 'big'];
@@ -276,7 +279,7 @@ function build() {
   for (let w = 0; w < WEEKS; w++) {
     const week = [...KINDS, ...WEEKEND[w % WEEKEND.length]];
     for (let d = 0; d < 7; d++) {
-      const date = Fables.addDays(FIRST_MONDAY, 7 * w + d);
+      const date = Fables.addDays(FIRST_MONDAY, 7 * (w < LAUNCH_WEEKS ? w : w + 1) + d);
       const sunday = d === 6;
       const kinds = sunday ? [...KINDS, ...EXTRA] : [week[d], week[d], week[d]];
       const parts = kinds.map((k) => part(k, robotTurn++ % ROBOTS.length));
@@ -297,8 +300,10 @@ function build() {
         label: LABEL[kind], moral: MORAL[kind], [level]: make(kind, level) });
     }
   }
-  // Rounds before launch day are laid out (so every later round and Unlimited stays the same) but not kept.
-  daily.splice(0, daily.findIndex((p) => Fables.dayNumber(p.date) >= Fables.dayNumber(LAUNCH_DAY)));
+  // Rounds before launch day move to the held week, after the launch bank.
+  const held = daily.splice(0, daily.findIndex((p) => Fables.dayNumber(p.date) >= Fables.dayNumber(LAUNCH_DAY)));
+  daily.push(...held.map((p) => ({ ...p, date: Fables.addDays(p.date, 7 * LAUNCH_WEEKS) })));
+  daily.sort((a, b) => Fables.dayNumber(a.date) - Fables.dayNumber(b.date));
   const numbered = Fables.assignSerials(daily).map((p) => {
     const id = `fair-d-${String(p.serial).padStart(4, '0')}`;
     return { id, ...p, parts: p.parts.map((q, k) => ({ id: `${id}${'abcde'[k]}`, ...q })) };

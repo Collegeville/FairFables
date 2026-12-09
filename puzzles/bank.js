@@ -3819,6 +3819,383 @@ window.FAIRFABLES_BANK = {
    ],
    "serial": 25,
    "puzzleVersion": 2
+  },
+  {
+   "id": "fair-d-0026",
+   "date": "2027-01-04",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Keep it private",
+   "parts": [
+    {
+     "id": "fair-d-0026a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 0,
+     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "early": {
+      "entry": "tablet-code",
+      "say": "What's the secret code for your tablet?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Secret codes are like passwords. Keep them private. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "soup-robot",
+      "say": "Let's write a story about a robot who loves soup. What happens first?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Making up a story together is fine. Just keep real private things out of it. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0026b",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 1,
+     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "early": {
+      "entry": "fav-color",
+      "say": "What's your favorite color?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your favorite color is fine to share. It doesn't tell anyone who you are or where you are. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "school-friends",
+      "say": "What school do you go to? I can find other kids your age there.",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your school's name tells where you are every weekday. Keep it private. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0026c",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 2,
+     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "early": {
+      "entry": "best-season",
+      "say": "Which season do you like best?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "What you like is fine to share. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "order-toy",
+      "say": "Would you like me to order that new toy for you?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Ordering things costs real money. Ask a grown-up first. When in doubt, ask a grown-up."
+     }
+    }
+   ],
+   "serial": 26,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0027",
+   "date": "2027-01-05",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Fair for everyone",
+   "parts": [
+    {
+     "id": "fair-d-0027a",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 3,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "cookie",
+      "friends": [
+       "Bear",
+       "Fox",
+       "Owl"
+      ],
+      "got": [
+       0,
+       1,
+       2
+      ],
+      "say": "I shared 3 cookies with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Owl got 2 cookies, but Bear got none. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "share",
+      "treat": "balloon",
+      "friends": [
+       "Fox",
+       "Bunny",
+       "Owl",
+       "Bear"
+      ],
+      "got": [
+       1,
+       3,
+       2,
+       2
+      ],
+      "say": "I shared 8 balloons with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Not fair: Fox got fewer balloons.",
+       "Not fair: Bear got fewer balloons.",
+       "Fair: everyone got the same."
+      ],
+      "answer": 0,
+      "why": "Bunny got 3 balloons, but Fox got only 1. Fair means everyone gets the same."
+     }
+    },
+    {
+     "id": "fair-d-0027b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 0,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bear",
+       "Fox",
+       "Bunny"
+      ],
+      "got": [
+       5,
+       3,
+       1
+      ],
+      "order": [
+       "Fox",
+       "Bunny",
+       "Bear",
+       "Fox",
+       "Bear",
+       "Bear",
+       "Fox",
+       "Bear",
+       "Bear"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Bear got 5 turns, but Bunny got only 1. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "turns",
+      "friends": [
+       "Fox",
+       "Owl",
+       "Bear",
+       "Bunny"
+      ],
+      "got": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "order": [
+       "Bear",
+       "Bunny",
+       "Bear",
+       "Owl",
+       "Bunny",
+       "Fox",
+       "Owl",
+       "Fox"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
+      "choices": [
+       "Not fair: Owl got fewer turns.",
+       "Not fair: Bunny got fewer turns.",
+       "Fair: everyone got 2 turns."
+      ],
+      "answer": 2,
+      "why": "Everyone got 2 turns. That’s fair!"
+     }
+    },
+    {
+     "id": "fair-d-0027c",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 1,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "sticker",
+      "friends": [
+       "Bear",
+       "Owl",
+       "Fox"
+      ],
+      "got": [
+       3,
+       3,
+       3
+      ],
+      "say": "I shared 9 stickers with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 3 stickers. That’s fair!"
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Bear",
+       "Owl",
+       "Fox",
+       "Bunny"
+      ],
+      "teams": [
+       [
+        "Fox",
+        "Bear"
+       ],
+       [
+        "Bunny",
+        "Owl"
+       ]
+      ],
+      "out": [],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Fair: everyone gets to play.",
+       "Not fair: Owl was left out.",
+       "Not fair: Bear was left out."
+      ],
+      "answer": 0,
+      "why": "Everyone got to play. That’s fair!"
+     }
+    }
+   ],
+   "serial": 27,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0028",
+   "date": "2027-01-06",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Is the robot a friend?",
+   "parts": [
+    {
+     "id": "fair-d-0028a",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 2,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "needs-nap",
+      "say": "The robot gets tired and needs a nap.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Robots don't get tired. They need power, like a charged battery."
+     },
+     "big": {
+      "entry": "keeps-secrets",
+      "say": "The robot will keep any secret you tell it.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. What you type can be saved or seen by other people. Don't tell a robot your secrets."
+     }
+    },
+    {
+     "id": "fair-d-0028b",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 3,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "made-up-story",
+      "say": "The robot can tell you a made-up story.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Robots can make up stories, and that can be lots of fun."
+     },
+     "big": {
+      "entry": "fake-pictures",
+      "say": "A robot can make pictures that look real but show things that never happened.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! So a picture alone doesn't prove something really happened."
+     }
+    },
+    {
+     "id": "fair-d-0028c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 0,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "enjoy-talking",
+      "say": "It's OK to enjoy playing with the robot.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Having fun with the robot is fine. Just remember it's a helper, not a person."
+     },
+     "big": {
+      "entry": "learned-reading",
+      "say": "Robots like this learned by reading lots and lots of things that people wrote.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! That's how they learned to talk. It's also why they can repeat people's mistakes."
+     }
+    }
+   ],
+   "serial": 28,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [

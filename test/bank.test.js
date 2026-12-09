@@ -26,7 +26,7 @@ test('the committed bank is exactly what the builder makes', () => {
 
 test('the bank passes the core checks, with four weeks of rounds and 40 Unlimited a level', () => {
   assert.deepEqual(Fables.validateBank(committed), { ok: true, errors: [] });
-  assert.ok(committed.daily.length >= 25, 'four weeks of daily rounds, less the three days before launch');
+  assert.ok(committed.daily.length >= 28, 'four weeks of daily rounds, the three before launch held to the week after');
   assert.equal(committed.daily[0].date, '2026-12-10', 'daily rounds start on launch day, a Thursday');
   for (const l of [1, 2]) assert.ok(committed.unlimited.filter((p) => p.level === l).length >= 40, `level ${l}`);
 });
