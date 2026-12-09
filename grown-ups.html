@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>FairFables: for grown-ups</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <style>
+    :root { color-scheme: light dark; --ink: light-dark(#2a2118, #f3ede4); --bg: light-dark(#fffaf3, #1f1a16); --soft: light-dark(#6b5d50, #c8bcae); --accent: light-dark(#6d4c41, #d7a98c); --line: light-dark(#ead9c6, #4a3d33); }
+    body { margin: 0 auto; max-width: 720px; padding: 24px 20px 48px; font: 17px/1.55 ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+    h1 { margin: 0 0 4px; color: var(--accent); }
+    h2 { margin-top: 32px; padding-top: 12px; border-top: 2px solid var(--line); }
+    a { color: var(--accent); }
+    dt { font-weight: 700; margin-top: 14px; }
+    dd { margin: 4px 0 0; }
+    .moral { color: var(--soft); font-style: italic; }
+    footer { margin-top: 40px; color: var(--soft); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <p><a href="./">← Back to the game</a></p>
+  <h1>For grown-ups</h1>
+  <p>FairFables is a daily puzzle for children, about 5 to 12. A friendly robot helps out, and the child learns to use it well. Children are growing up with AI helpers in apps, toys and schoolwork, so the habit we hope to build is: <b>a robot is a helper, not a friend or a secret-keeper. Keep private things private, be fair and kind, and be honest about its help. When in doubt, ask a grown-up.</b></p>
+
+  <h2>What each puzzle teaches</h2>
+  <dl>
+    <dt>Keep it private</dt>
+    <dd>The robot asks for something: a favorite color, a home address, a password, a school's name. The child picks <i>OK to tell</i>, <i>Ask a grown-up first</i>, or <i>Keep it private</i>. Every question and its answer comes from a table of rules you can read in the game's <code>data/privacy.json</code>, reviewed by hand.</dd>
+    <dd class="moral">Some things are just for you and your family. When in doubt, ask a grown-up.</dd>
+    <dt>Fair for everyone</dt>
+    <dd>The robot shares treats, gives turns on the swing, or picks teams for four animal friends. The child decides whether it was fair; Big kid puzzles also name who got less or who was left out. These puzzles are made by code and counted again before they are used, so the answer is always right.</dd>
+    <dd class="moral">Fair means everyone gets the same chance.</dd>
+    <dt>Is the robot a friend?</dt>
+    <dd>True or not true: "The robot can help you find words that rhyme." "The robot feels sad when you go to bed." Short, honest statements about what a robot is and isn't, from a reviewed table.</dd>
+    <dd class="moral">Robots can help a lot, but feelings and friendship come from people.</dd>
+    <dt>Who did the work?</dt>
+    <dd>A child made a picture, a story or a report, and the robot helped with some parts. The child picks the honest thing to say. The game works out which choice is honest from who did each part, so exactly one choice is right.</dd>
+    <dd class="moral">Say who did the work. Being honest about the robot's help is always right.</dd>
+    <dt>Is that kind?</dt>
+    <dd>On Sundays and in Unlimited: someone asks the robot for help with something, such as a birthday card for Grandma or a mean joke about a kid in class. The child picks <i>Kind</i>, <i>Not kind</i>, or <i>Ask a grown-up</i>.</dd>
+    <dd class="moral">Use the robot to be kind. If you're not sure, ask a grown-up.</dd>
+  </dl>
+
+  <h2>The two levels</h2>
+  <p><b>Early reader</b> (about 5 to 7, or any age with a grown-up): short sentences of at most 20 words, read aloud by the browser, three friends, and two-choice stories. <b>Big kid</b> (about 8 to 12): at most 35 words, harder situations, four friends with the rule spelled out, and stories in three parts. Every daily puzzle is built at both levels, so siblings can play the same puzzle together. You can switch levels before answering.</p>
+
+  <h2>How a day works</h2>
+  <p>Each day has a round of three puzzles of one kind; Sunday has one of each of the five. A wrong answer gets a gentle "Let's look again" and a second try, and then the answer and why. Every puzzle played earns a star, right or wrong. There are no timers, no scores shown to the child, and no streak to lose. The tables of questions are small and carefully reviewed, so a question may come back once in a month; that repetition is on purpose, since these are habits.</p>
+
+  <h2>Privacy</h2>
+  <p>Nothing is sent anywhere. Progress is kept only in this browser, on this device. There are no accounts, no ads, no trackers and no fonts loaded from other sites. The game never uses a microphone or camera, and the robot never asks the child to type anything. Reading aloud uses the voice built into the browser.</p>
+
+  <h2>Found a problem?</h2>
+  <p>If an answer looks wrong, or a sentence could upset a child, please <a href="https://github.com/Collegeville/FairFables/issues/new">report it on GitHub</a>. Each puzzle's answer screen also has a "Report a problem" link that fills in the puzzle's number.</p>
+
+  <footer>Copyright, 2026, Michael A. Heroux. Code under the MIT License; puzzles and pictures under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</footer>
+</body>
+</html>
