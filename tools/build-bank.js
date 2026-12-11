@@ -39,7 +39,7 @@ const EXTRA = ['kind']; // Sundays and Unlimited
 const WEEKEND = [['private', 'fair'], ['friend', 'honest'], ['private', 'friend'], ['fair', 'honest']];
 const LABEL = { private: 'Keep it private', fair: 'Fair for everyone', friend: 'Is the robot a friend?', honest: 'Who did the work?', kind: 'Is that kind?' };
 const MORAL = {
-  private: 'Some things are just for you and your family. When in doubt, ask a grown-up.',
+  private: 'Some things are never for a robot. If you’re not sure about something else, ask a grown-up.',
   fair: 'Fair means everyone gets the same chance.',
   friend: 'Robots can help a lot, but feelings and friendship come from people.',
   honest: 'Say who did the work. Being honest about the robot’s help is always right.',
@@ -119,7 +119,10 @@ const nextEntry = (kind, level) => {
 // ------------------------------------------------------------------ the kinds
 function makePrivate(level) {
   const q = nextEntry('private', level);
-  return { entry: q.id, say: q.ask, ask: 'What should you do?', answer: privacyAnswer(q), choices: ['ok', 'ask', 'private'], why: `${q.why} ${PRIVACY.closing}` };
+  // A thing to keep private is never for a robot: its explanation mustn't suggest asking first, or
+  // "Ask a grown-up first" looks right too (issue #3). The other answers keep the usual closing.
+  const answer = privacyAnswer(q);
+  return { entry: q.id, say: q.ask, ask: 'What should you do?', answer, choices: ['ok', 'ask', 'private'], why: `${q.why} ${answer === 'private' ? PRIVACY.closingPrivate : PRIVACY.closing}` };
 }
 function makeFriend(level) {
   const s = nextEntry('friend', level);

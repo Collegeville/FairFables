@@ -72,7 +72,11 @@ test('privacy and kindness answers follow the reviewed rules', () => {
   for (const { p, d } of ofKind('private')) {
     const q = privacy.questions.find((x) => x.id === d.entry);
     assert.equal(d.answer, privacy.rules.find((r) => r.id === q.rule).answer, p.id);
-    assert.ok(d.why.endsWith(privacy.closing), `${p.id} ends with "${privacy.closing}"`);
+    // Something to keep private is never for a robot, so its explanation doesn't suggest asking first
+    // (that made "Ask a grown-up first" look right too: issue #3); the others close as usual.
+    const closing = d.answer === 'private' ? privacy.closingPrivate : privacy.closing;
+    assert.ok(d.why.endsWith(closing), `${p.id} ends with "${closing}"`);
+    if (d.answer === 'private') assert.ok(!/when in doubt/i.test(d.why), `${p.id} doesn't say "when in doubt"`);
   }
   for (const { p, d } of ofKind('kind')) {
     const q = kindness.requests.find((x) => x.id === d.entry);
