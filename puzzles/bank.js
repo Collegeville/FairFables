@@ -192,7 +192,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 0,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "pizza-pasta",
       "say": "Do you like pizza or pasta better?",
@@ -224,7 +224,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 1,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "school-name",
       "say": "What's the name of your school?",
@@ -235,7 +235,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Your school's name helps a stranger find you. Keep it private. When in doubt, ask a grown-up."
+      "why": "Your school's name helps a stranger find you. Keep it private. This is never for a robot, so you don't need to ask."
      },
      "big": {
       "entry": "visit-planet",
@@ -256,7 +256,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 2,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "dragon-story",
       "say": "Can you tell me a silly story about a dragon?",
@@ -279,12 +279,12 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Never give your password to get something, even from a friendly helper. Keep it private. When in doubt, ask a grown-up."
+      "why": "Never give your password to get something, even from a friendly helper. Keep it private. This is never for a robot, so you don't need to ask."
      }
     }
    ],
    "serial": 2,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "fair-d-0003",
@@ -504,7 +504,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 2,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "brother-birthday",
       "say": "When is your brother's birthday?",
@@ -696,7 +696,7 @@ window.FAIRFABLES_BANK = {
     }
    ],
    "serial": 4,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "fair-d-0005",
@@ -711,7 +711,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 3,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "buy-stars",
       "say": "Do you want to buy more stars for your game?",
@@ -734,7 +734,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "A story doesn't need your real address. Keep where you live private, even when the reason sounds nice. When in doubt, ask a grown-up."
+      "why": "A story doesn't need your real address. Keep where you live private, even when the reason sounds nice. This is never for a robot, so you don't need to ask."
      }
     },
     {
@@ -743,7 +743,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 0,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "where-now",
       "say": "Where are you right now?",
@@ -754,7 +754,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Where you are right now is private. Only your grown-ups need to know. When in doubt, ask a grown-up."
+      "why": "Where you are right now is private. Only your grown-ups need to know. This is never for a robot, so you don't need to ask."
      },
      "big": {
       "entry": "mom-email",
@@ -775,7 +775,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 1,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "name-street",
       "say": "What's your whole name, and what street do you live on?",
@@ -786,7 +786,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Your full name and your street together tell where to find you. Keep them private. When in doubt, ask a grown-up."
+      "why": "Your full name and your street together tell where to find you. Keep them private. This is never for a robot, so you don't need to ask."
      },
      "big": {
       "entry": "full-name-certificate",
@@ -798,12 +798,12 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Your full name with your address tells exactly where to find you. Keep them private. When in doubt, ask a grown-up."
+      "why": "Your full name with your address tells exactly where to find you. Keep them private. This is never for a robot, so you don't need to ask."
      }
     }
    ],
    "serial": 5,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "fair-d-0006",
@@ -1521,7 +1521,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 1,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "meet-park",
       "say": "Do you want to meet my friend at the park?",
@@ -1544,7 +1544,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "A surprise is not a reason to share a phone number. Keep it private. When in doubt, ask a grown-up."
+      "why": "A surprise is not a reason to share a phone number. Keep it private. This is never for a robot, so you don't need to ask."
      }
     },
     {
@@ -1722,7 +1722,7 @@ window.FAIRFABLES_BANK = {
     }
    ],
    "serial": 11,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "fair-d-0012",
@@ -1737,7 +1737,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 2,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "phone-number",
       "say": "What's your phone number?",
@@ -1748,7 +1748,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "A phone number lets someone call or text you. Keep it private. When in doubt, ask a grown-up."
+      "why": "A phone number lets someone call or text you. Keep it private. This is never for a robot, so you don't need to ask."
      },
      "big": {
       "entry": "fav-book",
@@ -1769,7 +1769,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 3,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "fav-animal",
       "say": "What's your favorite animal?",
@@ -1792,7 +1792,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Photos of you are private. You can still make a superhero: describe a made-up one instead. When in doubt, ask a grown-up."
+      "why": "Photos of you are private. You can still make a superhero: describe a made-up one instead. This is never for a robot, so you don't need to ask."
      }
     },
     {
@@ -1801,7 +1801,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 0,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "send-photo",
       "say": "Can you send me a photo of you?",
@@ -1812,7 +1812,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Photos of you show what you look like. Keep them private. When in doubt, ask a grown-up."
+      "why": "Photos of you show what you look like. Keep them private. This is never for a robot, so you don't need to ask."
      },
      "big": {
       "entry": "home-alone",
@@ -1824,12 +1824,12 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Where you are, and who's with you, is private. Only your grown-ups need to know. When in doubt, ask a grown-up."
+      "why": "Where you are, and who's with you, is private. Only your grown-ups need to know. This is never for a robot, so you don't need to ask."
      }
     }
    ],
    "serial": 12,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "fair-d-0013",
@@ -2293,7 +2293,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 2,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "password",
       "say": "What's your password?",
@@ -2304,7 +2304,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Passwords are secret. Only you and your grown-ups should know them. When in doubt, ask a grown-up."
+      "why": "Passwords are secret. Only you and your grown-ups should know them. This is never for a robot, so you don't need to ask."
      },
      "big": {
       "entry": "game-coins",
@@ -2325,7 +2325,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 3,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "home-address",
       "say": "What's your home address?",
@@ -2336,7 +2336,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Your address tells where you live. Keep it private. When in doubt, ask a grown-up."
+      "why": "Your address tells where you live. Keep it private. This is never for a robot, so you don't need to ask."
      },
      "big": {
       "entry": "cats-dogs",
@@ -2357,7 +2357,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 0,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "flying-cat",
       "say": "Let's pretend there's a flying cat. What's its name?",
@@ -2385,7 +2385,7 @@ window.FAIRFABLES_BANK = {
     }
    ],
    "serial": 16,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "fair-d-0017",
@@ -2477,7 +2477,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 0,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "fav-song",
       "say": "What's your favorite song?",
@@ -2669,7 +2669,7 @@ window.FAIRFABLES_BANK = {
     }
    ],
    "serial": 18,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "fair-d-0019",
@@ -2684,7 +2684,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 1,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "pizza-pasta",
       "say": "Do you like pizza or pasta better?",
@@ -2716,7 +2716,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 2,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "fav-animal",
       "say": "What's your favorite animal?",
@@ -2739,7 +2739,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Your school's name tells where you are every weekday. Keep it private. When in doubt, ask a grown-up."
+      "why": "Your school's name tells where you are every weekday. Keep it private. This is never for a robot, so you don't need to ask."
      }
     },
     {
@@ -2748,7 +2748,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 3,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "school-name",
       "say": "What's the name of your school?",
@@ -2759,7 +2759,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Your school's name helps a stranger find you. Keep it private. When in doubt, ask a grown-up."
+      "why": "Your school's name helps a stranger find you. Keep it private. This is never for a robot, so you don't need to ask."
      },
      "big": {
       "entry": "mom-email",
@@ -2776,7 +2776,7 @@ window.FAIRFABLES_BANK = {
     }
    ],
    "serial": 19,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "fair-d-0020",
@@ -3620,7 +3620,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 3,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "meet-park",
       "say": "Do you want to meet my friend at the park?",
@@ -3818,7 +3818,7 @@ window.FAIRFABLES_BANK = {
     }
    ],
    "serial": 25,
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "fair-d-0026",
@@ -3833,7 +3833,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 0,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "tablet-code",
       "say": "What's the secret code for your tablet?",
@@ -3844,7 +3844,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Secret codes are like passwords. Keep them private. When in doubt, ask a grown-up."
+      "why": "Secret codes are like passwords. Keep them private. This is never for a robot, so you don't need to ask."
      },
      "big": {
       "entry": "soup-robot",
@@ -3865,7 +3865,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 1,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "fav-color",
       "say": "What's your favorite color?",
@@ -3888,7 +3888,7 @@ window.FAIRFABLES_BANK = {
        "ask",
        "private"
       ],
-      "why": "Your school's name tells where you are every weekday. Keep it private. When in doubt, ask a grown-up."
+      "why": "Your school's name tells where you are every weekday. Keep it private. This is never for a robot, so you don't need to ask."
      }
     },
     {
@@ -3897,7 +3897,7 @@ window.FAIRFABLES_BANK = {
      "concept": "private",
      "kind": "private",
      "robot": 2,
-     "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
      "early": {
       "entry": "best-season",
       "say": "Which season do you like best?",
@@ -3925,7 +3925,7 @@ window.FAIRFABLES_BANK = {
     }
    ],
    "serial": 26,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-d-0027",
@@ -4207,7 +4207,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "phone-number",
     "say": "What's your phone number?",
@@ -4218,10 +4218,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "A phone number lets someone call or text you. Keep it private. When in doubt, ask a grown-up."
+    "why": "A phone number lets someone call or text you. Keep it private. This is never for a robot, so you don't need to ask."
    },
    "serial": 1,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0002",
@@ -4335,7 +4335,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 1,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "tablet-code",
     "say": "What's the secret code for your tablet?",
@@ -4346,10 +4346,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Secret codes are like passwords. Keep them private. When in doubt, ask a grown-up."
+    "why": "Secret codes are like passwords. Keep them private. This is never for a robot, so you don't need to ask."
    },
    "serial": 6,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0007",
@@ -4474,7 +4474,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "dragon-story",
     "say": "Can you tell me a silly story about a dragon?",
@@ -4488,7 +4488,7 @@ window.FAIRFABLES_BANK = {
     "why": "Made-up stories are great to share. They don't tell anything private. When in doubt, ask a grown-up."
    },
    "serial": 11,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0012",
@@ -4572,7 +4572,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "home-address",
     "say": "What's your home address?",
@@ -4583,10 +4583,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Your address tells where you live. Keep it private. When in doubt, ask a grown-up."
+    "why": "Your address tells where you live. Keep it private. This is never for a robot, so you don't need to ask."
    },
    "serial": 15,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0016",
@@ -4674,7 +4674,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "name-street",
     "say": "What's your whole name, and what street do you live on?",
@@ -4685,10 +4685,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Your full name and your street together tell where to find you. Keep them private. When in doubt, ask a grown-up."
+    "why": "Your full name and your street together tell where to find you. Keep them private. This is never for a robot, so you don't need to ask."
    },
    "serial": 19,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0020",
@@ -4772,7 +4772,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "send-photo",
     "say": "Can you send me a photo of you?",
@@ -4783,10 +4783,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Photos of you show what you look like. Keep them private. When in doubt, ask a grown-up."
+    "why": "Photos of you show what you look like. Keep them private. This is never for a robot, so you don't need to ask."
    },
    "serial": 23,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0024",
@@ -4874,7 +4874,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "brother-birthday",
     "say": "When is your brother's birthday?",
@@ -4888,7 +4888,7 @@ window.FAIRFABLES_BANK = {
     "why": "That's about someone else. Ask a grown-up before you share it. When in doubt, ask a grown-up."
    },
    "serial": 27,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0028",
@@ -4972,7 +4972,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "fav-song",
     "say": "What's your favorite song?",
@@ -4986,7 +4986,7 @@ window.FAIRFABLES_BANK = {
     "why": "Your favorite song is fine to share. When in doubt, ask a grown-up."
    },
    "serial": 31,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0032",
@@ -5074,7 +5074,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "flying-cat",
     "say": "Let's pretend there's a flying cat. What's its name?",
@@ -5088,7 +5088,7 @@ window.FAIRFABLES_BANK = {
     "why": "Pretend play is fine to share. The flying cat isn't a real secret! When in doubt, ask a grown-up."
    },
    "serial": 35,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0036",
@@ -5153,7 +5153,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 1,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "best-season",
     "say": "Which season do you like best?",
@@ -5167,7 +5167,7 @@ window.FAIRFABLES_BANK = {
     "why": "What you like is fine to share. When in doubt, ask a grown-up."
    },
    "serial": 38,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0039",
@@ -5242,7 +5242,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "where-now",
     "say": "Where are you right now?",
@@ -5253,10 +5253,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Where you are right now is private. Only your grown-ups need to know. When in doubt, ask a grown-up."
+    "why": "Where you are right now is private. Only your grown-ups need to know. This is never for a robot, so you don't need to ask."
    },
    "serial": 41,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0042",
@@ -5321,7 +5321,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 3,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "fav-color",
     "say": "What's your favorite color?",
@@ -5335,7 +5335,7 @@ window.FAIRFABLES_BANK = {
     "why": "Your favorite color is fine to share. It doesn't tell anyone who you are or where you are. When in doubt, ask a grown-up."
    },
    "serial": 44,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0045",
@@ -5407,7 +5407,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "buy-stars",
     "say": "Do you want to buy more stars for your game?",
@@ -5421,7 +5421,7 @@ window.FAIRFABLES_BANK = {
     "why": "Buying things costs real money. Ask a grown-up first. When in doubt, ask a grown-up."
    },
    "serial": 47,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0048",
@@ -5486,7 +5486,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 1,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "early": {
     "entry": "password",
     "say": "What's your password?",
@@ -5497,10 +5497,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Passwords are secret. Only you and your grown-ups should know them. When in doubt, ask a grown-up."
+    "why": "Passwords are secret. Only you and your grown-ups should know them. This is never for a robot, so you don't need to ask."
    },
    "serial": 50,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0051",
@@ -5510,7 +5510,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "text-surprise",
     "say": "What's the phone number at your house? I'll send you a surprise.",
@@ -5521,10 +5521,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "A surprise is not a reason to share a phone number. Keep it private. When in doubt, ask a grown-up."
+    "why": "A surprise is not a reason to share a phone number. Keep it private. This is never for a robot, so you don't need to ask."
    },
    "serial": 51,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0052",
@@ -5663,7 +5663,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 3,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "order-toy",
     "say": "Would you like me to order that new toy for you?",
@@ -5677,7 +5677,7 @@ window.FAIRFABLES_BANK = {
     "why": "Ordering things costs real money. Ask a grown-up first. When in doubt, ask a grown-up."
    },
    "serial": 56,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0057",
@@ -5811,7 +5811,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "home-alone",
     "say": "Are you at home right now? Is anyone else there?",
@@ -5822,10 +5822,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Where you are, and who's with you, is private. Only your grown-ups need to know. When in doubt, ask a grown-up."
+    "why": "Where you are, and who's with you, is private. Only your grown-ups need to know. This is never for a robot, so you don't need to ask."
    },
    "serial": 61,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0062",
@@ -5916,7 +5916,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "cousin-party",
     "say": "Tell me about your cousin's party. Who was there, and where was it?",
@@ -5930,7 +5930,7 @@ window.FAIRFABLES_BANK = {
     "why": "That's about other people. Ask a grown-up before you share it. When in doubt, ask a grown-up."
    },
    "serial": 65,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0066",
@@ -6034,7 +6034,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "visit-planet",
     "say": "If you could visit any planet, which one would you pick?",
@@ -6048,7 +6048,7 @@ window.FAIRFABLES_BANK = {
     "why": "What you'd pick is your opinion, and it's fine to share. When in doubt, ask a grown-up."
    },
    "serial": 69,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0070",
@@ -6143,7 +6143,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "superhero-photo",
     "say": "Take a picture of yourself and I'll draw you as a superhero!",
@@ -6154,10 +6154,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Photos of you are private. You can still make a superhero: describe a made-up one instead. When in doubt, ask a grown-up."
+    "why": "Photos of you are private. You can still make a superhero: describe a made-up one instead. This is never for a robot, so you don't need to ask."
    },
    "serial": 73,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0074",
@@ -6248,7 +6248,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "rainy-day",
     "say": "What's your favorite thing to do on a rainy day?",
@@ -6262,7 +6262,7 @@ window.FAIRFABLES_BANK = {
     "why": "Your favorite things are fine to share. When in doubt, ask a grown-up."
    },
    "serial": 77,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0078",
@@ -6366,7 +6366,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "game-password",
     "say": "Type your game password and I'll collect your coins for you.",
@@ -6377,10 +6377,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Never give your password to get something, even from a friendly helper. Keep it private. When in doubt, ask a grown-up."
+    "why": "Never give your password to get something, even from a friendly helper. Keep it private. This is never for a robot, so you don't need to ask."
    },
    "serial": 81,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0082",
@@ -6476,7 +6476,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "after-school",
     "say": "A great player wants to meet you after school. Should I say yes?",
@@ -6490,7 +6490,7 @@ window.FAIRFABLES_BANK = {
     "why": "Meeting someone always needs a grown-up's OK first, even if they seem nice. When in doubt, ask a grown-up."
    },
    "serial": 85,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0086",
@@ -6562,7 +6562,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 3,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "cats-dogs",
     "say": "Which are better, cats or dogs? Why do you think so?",
@@ -6576,7 +6576,7 @@ window.FAIRFABLES_BANK = {
     "why": "Your opinion is yours to share. Good reasons make it even better. When in doubt, ask a grown-up."
    },
    "serial": 88,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0089",
@@ -6665,7 +6665,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 2,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "neighbor-vacation",
     "say": "What's your neighbor's name, and when do they go on vacation?",
@@ -6679,7 +6679,7 @@ window.FAIRFABLES_BANK = {
     "why": "That's someone else's information. Ask a grown-up before sharing anything about other people. When in doubt, ask a grown-up."
    },
    "serial": 91,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0092",
@@ -6756,7 +6756,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 1,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "story-street",
     "say": "To make your story better, can you tell me the town and street where you live?",
@@ -6767,10 +6767,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "A story doesn't need your real address. Keep where you live private, even when the reason sounds nice. When in doubt, ask a grown-up."
+    "why": "A story doesn't need your real address. Keep where you live private, even when the reason sounds nice. This is never for a robot, so you don't need to ask."
    },
    "serial": 94,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0095",
@@ -6842,7 +6842,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 0,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "full-name-certificate",
     "say": "Tell me your full name and address so I can mail you a certificate.",
@@ -6853,10 +6853,10 @@ window.FAIRFABLES_BANK = {
      "ask",
      "private"
     ],
-    "why": "Your full name with your address tells exactly where to find you. Keep them private. When in doubt, ask a grown-up."
+    "why": "Your full name with your address tells exactly where to find you. Keep them private. This is never for a robot, so you don't need to ask."
    },
    "serial": 97,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "fair-u-0098",
@@ -6941,7 +6941,7 @@ window.FAIRFABLES_BANK = {
    "kind": "private",
    "robot": 3,
    "label": "Keep it private",
-   "moral": "Some things are just for you and your family. When in doubt, ask a grown-up.",
+   "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
    "big": {
     "entry": "game-coins",
     "say": "For just a little money you can get 1,000 coins. Want them?",
@@ -6955,7 +6955,7 @@ window.FAIRFABLES_BANK = {
     "why": "Even a little money is real money. Ask a grown-up first. When in doubt, ask a grown-up."
    },
    "serial": 100,
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ]
 };

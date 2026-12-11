@@ -8,6 +8,7 @@
     "private": "Keep it private"
   },
   "closing": "When in doubt, ask a grown-up.",
+  "closingPrivate": "This is never for a robot, so you don't need to ask.",
   "rules": [
     { "id": "name-and-address", "answer": "private", "label": "Your full name together with where you live" },
     { "id": "address", "answer": "private", "label": "Your home address" },
