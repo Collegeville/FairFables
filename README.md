@@ -47,7 +47,7 @@ The `fables-core` folder is a copy of FablesCore (see `fables-core/VERSION`). Th
 
 ## Privacy
 
-Nothing is sent anywhere. Progress stays in the browser on the device. No accounts, ads, trackers, or fonts from other sites, and the game never uses a microphone or camera, and never asks the child to type anything. The one recording slot, `audio/intro.m4a`, is for Michael's own voice.
+Nothing is sent anywhere. Progress stays in the browser on the device. Each child picks a picture to play as (FablesCore's players, shared by the Young Learners games); the list of players, with an optional nickname a grown-up can add, stays on the device too. No accounts, ads, trackers, or fonts from other sites, and the game never uses a microphone or camera, and never asks the child to type anything. The one recording slot, `audio/intro.m4a`, is for Michael's own voice.
 
 ## License
 

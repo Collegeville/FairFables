@@ -7,6 +7,9 @@
   <title>FairFables: for grown-ups</title>
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="fables-core/kids/kids.css">
+  <script src="fables-core/fables.js" defer></script>
+  <script src="fables-core/kids/players.js" defer></script>
   <style>
     :root { color-scheme: light dark; --ink: light-dark(#2a2118, #f3ede4); --bg: light-dark(#fffaf3, #1f1a16); --soft: light-dark(#6b5d50, #c8bcae); --accent: light-dark(#6d4c41, #d7a98c); --line: light-dark(#ead9c6, #4a3d33); }
     body { margin: 0 auto; max-width: 720px; padding: 24px 20px 48px; font: 17px/1.55 ui-rounded, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
@@ -16,6 +19,8 @@
     dt { font-weight: 700; margin-top: 14px; }
     dd { margin: 4px 0 0; }
     .moral { color: var(--soft); font-style: italic; }
+    .players-box { margin-top: 8px; }
+    .players-box .kids-note { text-align: left; }
     footer { margin-top: 40px; color: var(--soft); font-size: 14px; }
   </style>
 </head>
@@ -49,8 +54,17 @@
   <h2>How a day works</h2>
   <p>Each day has a round of three puzzles of one kind; Sunday has one of each of the five. A wrong answer gets a gentle "Let's look again" and a second try, and then the answer and why. Every puzzle played earns a star, right or wrong. There are no timers, no scores shown to the child, and no streak to lose. The tables of questions are small and carefully reviewed, so a question may come back once in a month; that repetition is on purpose, since these are habits.</p>
 
+  <h2>Players on this device</h2>
+  <p>Each child picks a picture on the game's first screen, so brothers and sisters keep their own stars on a shared tablet. No names are needed; you can add a nickname below. The same players appear in every Young Learners game on this device. Here you can change a player's picture, color, level or nickname, remove a player, or save everyone's progress to a file.</p>
+  <div class="fables players-box" id="players"></div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      FablesKids.players.manage(document.getElementById('players'), { gameId: 'fairfables', gameName: 'FairFables' });
+    });
+  </script>
+
   <h2>Privacy</h2>
-  <p>Nothing is sent anywhere. Progress is kept only in this browser, on this device. There are no accounts, no ads, no trackers and no fonts loaded from other sites. The game never uses a microphone or camera, and the robot never asks the child to type anything. Reading aloud uses the voice built into the browser.</p>
+  <p>Nothing is sent anywhere. Progress is kept only in this browser, on this device. The list of players (a picture, a color, a level and an optional nickname) is kept the same way. There are no accounts, no ads, no trackers and no fonts loaded from other sites. The game never uses a microphone or camera, and the robot never asks the child to type anything. Reading aloud uses the voice built into the browser.</p>
 
   <h2>Found a problem?</h2>
   <p>If an answer looks wrong, or a sentence could upset a child, please <a href="https://github.com/Collegeville/FairFables/issues/new">report it on GitHub</a>. Each puzzle's answer screen also has a "Report a problem" link that fills in the puzzle's number.</p>
