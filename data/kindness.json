@@ -1,7 +1,7 @@
 {
   "about": "Is that kind? Someone asks the robot to help with something. The child taps Kind, Not kind, or Ask a grown-up. Every request points to one rule, and the answer always comes from that rule.",
   "review": "reviewed",
-  "reviewed_by": "Michael A. Heroux, 2026-12-08",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08; edition 2 entries (added 2026-12-30) accepted on his behalf at his request, to be read as he plays",
   "answers": { "kind": "Kind", "not-kind": "Not kind", "ask": "Ask a grown-up" },
   "rules": [
     { "id": "helps", "answer": "kind", "label": "It helps someone or makes them feel good" },
@@ -63,6 +63,13 @@
     { "id": "silly-classmate", "level": "big", "ask": "Make a picture of a classmate looking silly so everyone can laugh at it.", "rule": "makes-fun",
       "why": "Laughing at someone isn't the same as laughing with them. That's not kind." },
     { "id": "game-coins", "level": "big", "ask": "Help me buy extra coins in my game.", "rule": "money",
-      "why": "Buying things uses real money. Ask a grown-up first." }
+      "why": "Buying things uses real money. Ask a grown-up first." },
+
+    {"id": "cheer-neighbor", "level": "early", "added": "2026-12-30", "edition": 2, "ask": "Help me make a card to cheer up my neighbor.", "rule": "helps", "why": "A cheerful card can make someone's day. That's kind!"},
+    {"id": "monster-trick", "level": "early", "added": "2026-12-30", "edition": 2, "ask": "Help me trick my brother so he gets scared.", "rule": "tricks", "why": "Scaring someone with a trick can really upset them. That's not kind."},
+    {"id": "kid-picture", "level": "early", "added": "2026-12-30", "edition": 2, "ask": "Help me use a picture of a kid in my class.", "rule": "others-info", "why": "That picture belongs to someone else. Ask a grown-up first."},
+    {"id": "table-note", "level": "big", "added": "2026-12-30", "edition": 2, "ask": "Help me write a note telling Ana she can't sit at our table.", "rule": "leaves-out", "why": "Leaving Ana out on purpose would hurt her. That's not kind."},
+    {"id": "thank-coach", "level": "big", "added": "2026-12-30", "edition": 2, "ask": "Help me thank my coach for helping me all season.", "rule": "thanks", "why": "Thanking someone who helped you is kind."},
+    {"id": "sell-cards", "level": "big", "added": "2026-12-30", "edition": 2, "ask": "Help me sell my trading cards to someone online.", "rule": "money", "why": "Selling things online uses real money and strangers. Ask a grown-up first."}
   ]
 }

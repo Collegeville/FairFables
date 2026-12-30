@@ -9,7 +9,7 @@ const { readFileSync, existsSync, mkdtempSync, rmSync } = require('node:fs');
 const { join } = require('node:path');
 const { tmpdir } = require('node:os');
 const Fables = require('../fables-core/fables.js');
-const { build, allProblems, checkPuzzle, honest, fairOf, KINDS, EXTRA, WORD_LIMIT, USES } = require('../tools/build-bank.js');
+const { build, allProblems, checkPuzzle, honest, fairOf, KINDS, EXTRA, WORD_LIMIT, USES, EDITION_2 } = require('../tools/build-bank.js');
 const { buildSite, loadBank } = require('../tools/build-site.js');
 
 const ROOT = join(__dirname, '..');
@@ -55,10 +55,14 @@ test('only reviewed data is used, and every table entry comes from its level', (
   for (const { p, l, d } of everyLevel) if (p.kind !== 'fair') assert.ok(d.entry, `${p.id} names its entry`);
 });
 
-test('a table entry comes up at most twice per level, and never twice in one round', () => {
+test('a table entry comes up at most twice per level in an edition, and never twice in one round', () => {
   assert.equal(USES, 2);
   const uses = new Map();
-  for (const { p, l, d } of everyLevel) if (d.entry) uses.set(`${p.kind}:${l}:${d.entry}`, (uses.get(`${p.kind}:${l}:${d.entry}`) ?? 0) + 1);
+  const second = new Set(committed.daily.filter((d) => d.date >= EDITION_2.first).flatMap((d) => d.parts.map((p) => p.id)));
+  for (const { p, l, d } of everyLevel) if (d.entry) {
+    const k = `${p.kind}:${l}:${d.entry}:${second.has(p.id) ? 2 : 1}`;
+    uses.set(k, (uses.get(k) ?? 0) + 1);
+  }
   for (const [k, n] of uses) assert.ok(n <= 2, `${k} ${n} times`);
   for (const day of committed.daily) for (const l of ['early', 'big']) {
     const ids = day.parts.map((p) => p[l].entry).filter(Boolean);

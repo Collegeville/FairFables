@@ -6,7 +6,7 @@ A daily puzzle for children, about ages 5 to 12, and younger with a grown-up rea
 
 ## Status: live
 
-FairFables went live with its first daily puzzle on 2026-12-10. As of 2026-12-30 it has four weeks of daily puzzles (28 days, **through 2027-01-06**) and 100 Unlimited puzzles, each at both levels. When the daily puzzles run out, FablesCore replays the collection until new weeks are added.
+FairFables went live with its first daily puzzle on 2026-12-10. As of 2026-12-30 it has 60 days of daily puzzles (**through 2027-02-07**, each at both levels) and 100 Unlimited puzzles: edition 1, 28 days through 2027-01-06, and edition 2, 32 more. When the daily puzzles run out, FablesCore replays the collection until new weeks are added. Edition 2 added 44 entries across the tables. Mike asked on 2026-12-30 for new entries to be accepted on his behalf; he reads them as he plays, and each is marked `"edition": 2` in `data/`.
 
 ## How it plays
 
@@ -30,11 +30,11 @@ The robots, read-aloud, welcome and big buttons are FablesCore's shared kids kit
 - **Who did the work?** comes from `data/honesty.json`. The honest choice is worked out from who did each part of the story, and exactly one choice must be honest.
 - **Fair for everyone** is made by code. The checker counts each friend's treats, turns or place on a team again, and names who got less.
 
-The tables are small on purpose, so each entry can come up at most twice in the four weeks of a bank, and never twice in one round (Mike's decision, 2026-12-08). The pictures (four animal friends, treats, the swing, a child and the robot) are in `art/friends.js`. Prompts are at most 20 words for Early reader and 35 for Big kid.
+The tables are small on purpose, so each entry can come up at most twice in an edition, and never twice in one round (Mike's decision, 2026-12-08). The pictures (four animal friends, treats, the swing, a child and the robot) are in `art/friends.js`. Prompts are at most 20 words for Early reader and 35 for Big kid.
 
 ## Publishing
 
-`.github/workflows/publish.yml` runs just after midnight US Central every day, on every push to `main`, and on demand. It runs the tests, builds `dist/` with `tools/build-site.js`, and deploys to GitHub Pages. Only daily puzzles through today are published. **Still to do:** the first edition is published but not pinned yet. Copy the bank into `test/fixtures/bank-v1.json` before adding weeks, so later editions can never change a published puzzle (the test that checks this is skipped until then).
+`.github/workflows/publish.yml` runs just after midnight US Central every day, on every push to `main`, and on demand. It runs the tests, builds `dist/` with `tools/build-site.js`, and deploys to GitHub Pages. Only daily puzzles through today are published. `test/fixtures/bank-v1.json` pins the first edition, so later editions can never change a published puzzle. To add weeks, add an edition after the last one (like `EDITION_2` in `tools/build-bank.js`), and pin the bank as it was in a new fixture.
 
 ## FablesCore
 

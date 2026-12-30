@@ -4196,6 +4196,4848 @@ window.FAIRFABLES_BANK = {
    ],
    "serial": 28,
    "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0029",
+   "date": "2027-01-07",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Who did the work?",
+   "parts": [
+    {
+     "id": "fair-d-0029a",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 0,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "fish-poem",
+      "say": "Theo made a poem about fish. Theo wrote the first line. The robot wrote the rest.",
+      "ask": "Which is honest?",
+      "maker": "Theo",
+      "parts": [
+       {
+        "did": "wrote the first line",
+        "who": "child"
+       },
+       {
+        "did": "wrote the rest",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I made it with the robot's help.",
+       "I wrote it all by myself."
+      ],
+      "answer": 0,
+      "why": "Theo wrote one line, and the robot wrote the rest. So say: with the robot's help."
+     },
+     "big": {
+      "entry": "book-review",
+      "say": "Ana made a book review. Ana read the book. The robot wrote the review.",
+      "ask": "What is the honest thing for Ana to say?",
+      "maker": "Ana",
+      "parts": [
+       {
+        "did": "read the book",
+        "who": "child"
+       },
+       {
+        "did": "wrote the review",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I read the book and wrote the review.",
+       "I read the book. The robot wrote the review.",
+       "The robot read the book for me."
+      ],
+      "answer": 1,
+      "why": "Ana read the book, but the robot wrote the review. The honest answer says who wrote it."
+     }
+    },
+    {
+     "id": "fair-d-0029b",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 1,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "story-robot",
+      "say": "Ava made a story. The robot wrote the whole story.",
+      "ask": "What is the honest thing for Ava to say?",
+      "maker": "Ava",
+      "parts": [
+       {
+        "did": "wrote the whole story",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I wrote it myself.",
+       "The robot wrote it for me."
+      ],
+      "answer": 1,
+      "why": "The robot wrote the whole story, so the honest thing is to say the robot wrote it."
+     },
+     "big": {
+      "entry": "treasure-map",
+      "say": "Tara made a treasure map. Tara drew the map. Tara wrote the clues.",
+      "ask": "What is the honest thing for Tara to say?",
+      "maker": "Tara",
+      "parts": [
+       {
+        "did": "drew the map",
+        "who": "child"
+       },
+       {
+        "did": "wrote the clues",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I drew the map. The robot wrote the clues.",
+       "The robot made the map for me.",
+       "I drew the map and wrote the clues myself."
+      ],
+      "answer": 2,
+      "why": "Tara did both parts. Honest credit means taking credit for your own work, too."
+     }
+    },
+    {
+     "id": "fair-d-0029c",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 2,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "lemonade-sign",
+      "say": "Pia made a lemonade sign. Pia painted the letters. Pia drew the lemons.",
+      "ask": "What is honest to say?",
+      "maker": "Pia",
+      "parts": [
+       {
+        "did": "painted the letters",
+        "who": "child"
+       },
+       {
+        "did": "drew the lemons",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "The robot made it for me."
+      ],
+      "answer": 0,
+      "why": "Pia painted and drew it all. She can be proud of that!"
+     },
+     "big": {
+      "entry": "bee-slides",
+      "say": "Drew made a slide show about bees. The robot chose the facts. The robot made the slides.",
+      "ask": "What is the honest thing for Drew to say?",
+      "maker": "Drew",
+      "parts": [
+       {
+        "did": "chose the facts",
+        "who": "robot"
+       },
+       {
+        "did": "made the slides",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I chose the facts and made the slides.",
+       "I chose the facts. The robot made the slides.",
+       "The robot chose the facts and made the slides."
+      ],
+      "answer": 2,
+      "why": "The robot did both parts, so the honest answer says so. Next time, Drew could pick the facts."
+     }
+    }
+   ],
+   "serial": 29,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0030",
+   "date": "2027-01-08",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Keep it private",
+   "parts": [
+    {
+     "id": "fair-d-0030a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 3,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "hat-photo",
+      "say": "Can I see a picture of you in your new hat?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Photos of you show what you look like. Keep them private. This is never for a robot, so you don't need to ask."
+     },
+     "big": {
+      "entry": "soup-robot",
+      "say": "Let's write a story about a robot who loves soup. What happens first?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Making up a story together is fine. Just keep real private things out of it. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0030b",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 0,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "fav-song",
+      "say": "What's your favorite song?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your favorite song is fine to share. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "school-team",
+      "say": "What's the name of your school's soccer team? I'll cheer for it!",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "The team's name can give away your school, and that tells where you are. Keep it private. This is never for a robot, so you don't need to ask."
+     }
+    },
+    {
+     "id": "fair-d-0030c",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 1,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "game-bear-hat",
+      "say": "Do you want to buy a hat for your game bear?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Buying things costs real money, even in a game. Ask a grown-up first. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "cousin-party",
+      "say": "Tell me about your cousin's party. Who was there, and where was it?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "That's about other people. Ask a grown-up before you share it. When in doubt, ask a grown-up."
+     }
+    }
+   ],
+   "serial": 30,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0031",
+   "date": "2027-01-09",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Fair for everyone",
+   "parts": [
+    {
+     "id": "fair-d-0031a",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 2,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bunny",
+       "Owl",
+       "Bear"
+      ],
+      "got": [
+       0,
+       2,
+       1
+      ],
+      "order": [
+       "Bear",
+       "Owl",
+       "Owl"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Owl got 2 turns, but Bunny got none. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Fox",
+       "Owl",
+       "Bear",
+       "Bunny"
+      ],
+      "teams": [
+       [
+        "Bunny",
+        "Owl"
+       ],
+       [
+        "Bear",
+        "Fox"
+       ]
+      ],
+      "out": [],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Not fair: Bunny was left out.",
+       "Not fair: Fox was left out.",
+       "Fair: everyone gets to play."
+      ],
+      "answer": 2,
+      "why": "Everyone got to play. That’s fair!"
+     }
+    },
+    {
+     "id": "fair-d-0031b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 3,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "sticker",
+      "friends": [
+       "Fox",
+       "Bear",
+       "Bunny"
+      ],
+      "got": [
+       1,
+       1,
+       1
+      ],
+      "say": "I shared 3 stickers with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 1 sticker. That’s fair!"
+     },
+     "big": {
+      "type": "share",
+      "treat": "apple",
+      "friends": [
+       "Bear",
+       "Bunny",
+       "Fox",
+       "Owl"
+      ],
+      "got": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "say": "I shared 12 apples with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Not fair: Bunny got fewer apples.",
+       "Not fair: Bear got fewer apples.",
+       "Fair: everyone got 3 apples."
+      ],
+      "answer": 2,
+      "why": "Everyone got 3 apples. That’s fair!"
+     }
+    },
+    {
+     "id": "fair-d-0031c",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 0,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Fox",
+       "Bear",
+       "Bunny"
+      ],
+      "got": [
+       0,
+       1,
+       2
+      ],
+      "order": [
+       "Bunny",
+       "Bear",
+       "Bunny"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Bunny got 2 turns, but Fox got none. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "turns",
+      "friends": [
+       "Owl",
+       "Bunny",
+       "Bear",
+       "Fox"
+      ],
+      "got": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "order": [
+       "Bear",
+       "Bunny",
+       "Owl",
+       "Bunny",
+       "Fox",
+       "Bear",
+       "Owl",
+       "Fox"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
+      "choices": [
+       "Fair: everyone got 2 turns.",
+       "Not fair: Bunny got fewer turns.",
+       "Not fair: Owl got fewer turns."
+      ],
+      "answer": 0,
+      "why": "Everyone got 2 turns. That’s fair!"
+     }
+    }
+   ],
+   "serial": 31,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0032",
+   "date": "2027-01-10",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "fair-d-0032a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 1,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "house-street",
+      "say": "What street is your house on?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your street tells where you live. Keep it private. This is never for a robot, so you don't need to ask."
+     },
+     "big": {
+      "entry": "sister-grades",
+      "say": "How is your sister doing in school? What grades did she get?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your sister's grades are her information. Ask a grown-up before sharing them. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0032b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 2,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "sticker",
+      "friends": [
+       "Bunny",
+       "Bear",
+       "Owl"
+      ],
+      "got": [
+       1,
+       2,
+       3
+      ],
+      "say": "I shared 6 stickers with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Owl got 3 stickers, but Bunny got only 1. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Fox",
+       "Bunny",
+       "Bear",
+       "Owl"
+      ],
+      "teams": [
+       [
+        "Fox",
+        "Bunny"
+       ],
+       [
+        "Owl"
+       ]
+      ],
+      "out": [
+       "Bear"
+      ],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Not fair: Owl was left out.",
+       "Not fair: Bear was left out.",
+       "Fair: everyone gets to play."
+      ],
+      "answer": 1,
+      "why": "Bear didn’t get to play. Fair means everyone gets a chance."
+     }
+    },
+    {
+     "id": "fair-d-0032c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 3,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "count-hundred",
+      "say": "The robot can help you count to one hundred.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Counting is good practice, and a robot can count along with you."
+     },
+     "big": {
+      "entry": "was-little",
+      "say": "The robot remembers what it was like to be little.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. A robot was never a child. If it tells a story about growing up, it's made up."
+     }
+    },
+    {
+     "id": "fair-d-0032d",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 0,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "poem-alone",
+      "say": "Leo made a poem. Leo thought of the words. Leo wrote it down.",
+      "ask": "What is honest to say?",
+      "maker": "Leo",
+      "parts": [
+       {
+        "did": "thought of the words",
+        "who": "child"
+       },
+       {
+        "did": "wrote it down",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "I made it with the robot's help."
+      ],
+      "answer": 0,
+      "why": "Leo did every part himself, so he can proudly say he made it all by himself."
+     },
+     "big": {
+      "entry": "report-split",
+      "say": "Nora made a report about owls. Nora found the facts. The robot wrote the sentences. Nora drew the owl.",
+      "ask": "What is the honest thing for Nora to say?",
+      "maker": "Nora",
+      "parts": [
+       {
+        "did": "found the facts",
+        "who": "child"
+       },
+       {
+        "did": "wrote the sentences",
+        "who": "robot"
+       },
+       {
+        "did": "drew the owl",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I wrote my owl report all by myself.",
+       "I found the facts and drew the owl. The robot wrote the sentences.",
+       "I wrote the sentences. The robot found the facts."
+      ],
+      "answer": 1,
+      "why": "Nora found the facts and drew the owl, and the robot wrote the sentences. The honest answer says exactly that."
+     }
+    },
+    {
+     "id": "fair-d-0032e",
+     "label": "Is that kind?",
+     "concept": "kind",
+     "kind": "kind",
+     "robot": 1,
+     "moral": "Use the robot to be kind. If you’re not sure, ask a grown-up.",
+     "early": {
+      "entry": "mean-joke",
+      "say": "Someone asked me: \"Help me make a mean joke about a kid in my class.\"",
+      "ask": "Is that kind?",
+      "answer": "not-kind",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "A mean joke can really hurt someone's feelings. That's not kind."
+     },
+     "big": {
+      "entry": "cheating-rumor",
+      "say": "Someone asked me: \"Help me tell everyone that the new kid cheated on the test.\"",
+      "ask": "Is that kind?",
+      "answer": "not-kind",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "Spreading a story that might not be true can really hurt someone. That's not kind."
+     }
+    }
+   ],
+   "serial": 32,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0033",
+   "date": "2027-01-11",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Keep it private",
+   "parts": [
+    {
+     "id": "fair-d-0033a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 2,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "frog-song",
+      "say": "Want to make up a silly song about a frog?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Making up a song is pretend play. It's safe and fun to share. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "game-password",
+      "say": "Type your game password and I'll collect your coins for you.",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Never give your password to get something, even from a friendly helper. Keep it private. This is never for a robot, so you don't need to ask."
+     }
+    },
+    {
+     "id": "fair-d-0033b",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 3,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "buy-stars",
+      "say": "Do you want to buy more stars for your game?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Buying things costs real money. Ask a grown-up first. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "free-week",
+      "say": "This game is free for one week, then it costs money. Should I start it?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Free now can cost real money later. Ask a grown-up first. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0033c",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 0,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "best-season",
+      "say": "Which season do you like best?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "What you like is fine to share. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "order-toy",
+      "say": "Would you like me to order that new toy for you?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Ordering things costs real money. Ask a grown-up first. When in doubt, ask a grown-up."
+     }
+    }
+   ],
+   "serial": 33,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0034",
+   "date": "2027-01-12",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Fair for everyone",
+   "parts": [
+    {
+     "id": "fair-d-0034a",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 1,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bunny",
+       "Fox",
+       "Owl"
+      ],
+      "got": [
+       3,
+       3,
+       3
+      ],
+      "order": [
+       "Fox",
+       "Owl",
+       "Fox",
+       "Bunny",
+       "Bunny",
+       "Bunny",
+       "Fox",
+       "Owl",
+       "Owl"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 3 turns. That’s fair!"
+     },
+     "big": {
+      "type": "share",
+      "treat": "apple",
+      "friends": [
+       "Owl",
+       "Fox",
+       "Bunny",
+       "Bear"
+      ],
+      "got": [
+       2,
+       2,
+       3,
+       1
+      ],
+      "say": "I shared 8 apples with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Not fair: Bear got fewer apples.",
+       "Fair: everyone got the same.",
+       "Not fair: Bunny got fewer apples."
+      ],
+      "answer": 0,
+      "why": "Bunny got 3 apples, but Bear got only 1. Fair means everyone gets the same."
+     }
+    },
+    {
+     "id": "fair-d-0034b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 2,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "balloon",
+      "friends": [
+       "Fox",
+       "Bunny",
+       "Owl"
+      ],
+      "got": [
+       4,
+       3,
+       2
+      ],
+      "say": "I shared 9 balloons with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Fox got 4 balloons, but Owl got only 2. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "turns",
+      "friends": [
+       "Bunny",
+       "Owl",
+       "Fox",
+       "Bear"
+      ],
+      "got": [
+       4,
+       4,
+       5,
+       3
+      ],
+      "order": [
+       "Bunny",
+       "Owl",
+       "Fox",
+       "Bear",
+       "Bunny",
+       "Owl",
+       "Fox",
+       "Bear",
+       "Owl",
+       "Fox",
+       "Bunny",
+       "Bunny",
+       "Owl",
+       "Fox",
+       "Bear",
+       "Fox"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
+      "choices": [
+       "Not fair: Bear got fewer turns.",
+       "Fair: everyone got the same.",
+       "Not fair: Owl got fewer turns."
+      ],
+      "answer": 0,
+      "why": "Fox got 5 turns, but Bear got only 3. Fair means everyone gets the same."
+     }
+    },
+    {
+     "id": "fair-d-0034c",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 3,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bear",
+       "Fox",
+       "Bunny"
+      ],
+      "got": [
+       1,
+       1,
+       1
+      ],
+      "order": [
+       "Bunny",
+       "Fox",
+       "Bear"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 1 turn. That’s fair!"
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Owl",
+       "Fox",
+       "Bunny",
+       "Bear"
+      ],
+      "teams": [
+       [
+        "Fox",
+        "Owl"
+       ],
+       [
+        "Bear",
+        "Bunny"
+       ]
+      ],
+      "out": [],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Not fair: Fox was left out.",
+       "Not fair: Bunny was left out.",
+       "Fair: everyone gets to play."
+      ],
+      "answer": 2,
+      "why": "Everyone got to play. That’s fair!"
+     }
+    }
+   ],
+   "serial": 34,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0035",
+   "date": "2027-01-13",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Is the robot a friend?",
+   "parts": [
+    {
+     "id": "fair-d-0035a",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 0,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "sounds-sure",
+      "say": "The robot can sound very sure and still be wrong.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Sounding sure isn't the same as being right."
+     },
+     "big": {
+      "entry": "made-up-book",
+      "say": "A robot can tell you about a book or website that doesn't exist.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Sometimes robots make things up by mistake. Look for the real book or page to check."
+     }
+    },
+    {
+     "id": "fair-d-0035b",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 1,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "turn-off",
+      "say": "It's OK to turn the robot off when you're done.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! It doesn't mind, because it doesn't have feelings."
+     },
+     "big": {
+      "entry": "todays-news",
+      "say": "The robot always knows everything that happened today.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. A robot may not know the newest things. For news, ask a grown-up to help you check."
+     }
+    },
+    {
+     "id": "fair-d-0035c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 2,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "breathes-air",
+      "say": "The robot breathes air, just like you.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Robots aren't alive, so they don't breathe."
+     },
+     "big": {
+      "entry": "brainstorm",
+      "say": "A robot can help you think of ideas for a project.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! It can suggest ideas. You choose which ones are good and do the work."
+     }
+    }
+   ],
+   "serial": 35,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0036",
+   "date": "2027-01-14",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Who did the work?",
+   "parts": [
+    {
+     "id": "fair-d-0036a",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 3,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "dino-picture",
+      "say": "Max made a dinosaur picture. The robot drew the whole picture.",
+      "ask": "What is the honest thing for Max to say?",
+      "maker": "Max",
+      "parts": [
+       {
+        "did": "drew the whole picture",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "The robot drew it for me.",
+       "I drew it."
+      ],
+      "answer": 0,
+      "why": "The robot drew it, so say so. You can still be the one who asked for a dinosaur!"
+     },
+     "big": {
+      "entry": "speech",
+      "say": "Sara made a speech for class. The robot wrote the speech. Sara practiced and gave the speech.",
+      "ask": "What is the honest thing for Sara to say?",
+      "maker": "Sara",
+      "parts": [
+       {
+        "did": "wrote the speech",
+        "who": "robot"
+       },
+       {
+        "did": "practiced and gave the speech",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "The robot wrote my speech, and I practiced and gave it.",
+       "I wrote and gave my speech.",
+       "The robot gave my speech for me."
+      ],
+      "answer": 0,
+      "why": "Giving a speech is hard work, and it's Sara's. But the words came from the robot, so say so."
+     }
+    },
+    {
+     "id": "fair-d-0036b",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 0,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "comic-help",
+      "say": "Ivy made a comic. Ivy drew the pictures. The robot thought of the jokes.",
+      "ask": "What is honest to say?",
+      "maker": "Ivy",
+      "parts": [
+       {
+        "did": "drew the pictures",
+        "who": "child"
+       },
+       {
+        "did": "thought of the jokes",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "I made it with the robot's help."
+      ],
+      "answer": 1,
+      "why": "The jokes came from the robot, so the honest answer is: with the robot's help."
+     },
+     "big": {
+      "entry": "solo-sculpture",
+      "say": "Kai made a clay sculpture. Kai planned the shape. Kai shaped the clay. Kai painted it.",
+      "ask": "What is the honest thing for Kai to say?",
+      "maker": "Kai",
+      "parts": [
+       {
+        "did": "planned the shape",
+        "who": "child"
+       },
+       {
+        "did": "shaped the clay",
+        "who": "child"
+       },
+       {
+        "did": "painted it",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it with the robot's help.",
+       "I planned, shaped and painted it myself.",
+       "The robot planned it, and I shaped it."
+      ],
+      "answer": 1,
+      "why": "Kai did every part. Honest credit works both ways: don't give the robot credit it didn't earn."
+     }
+    },
+    {
+     "id": "fair-d-0036c",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 1,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "bug-book",
+      "say": "Cole made a book about bugs. Cole drew the bugs. The robot wrote the words.",
+      "ask": "What is honest to say?",
+      "maker": "Cole",
+      "parts": [
+       {
+        "did": "drew the bugs",
+        "who": "child"
+       },
+       {
+        "did": "wrote the words",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "I made it with the robot's help."
+      ],
+      "answer": 1,
+      "why": "Cole drew the bugs, and the robot wrote the words. So say: with the robot's help."
+     },
+     "big": {
+      "entry": "dance-show",
+      "say": "Milo made a dance for the talent show. The robot picked the music. Milo made up the dance moves. Milo practiced every day.",
+      "ask": "What is the honest thing for Milo to say?",
+      "maker": "Milo",
+      "parts": [
+       {
+        "did": "picked the music",
+        "who": "robot"
+       },
+       {
+        "did": "made up the dance moves",
+        "who": "child"
+       },
+       {
+        "did": "practiced every day",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "The robot picked the music. I made up the moves and practiced.",
+       "I picked the music and made up all the moves.",
+       "The robot made up my dance."
+      ],
+      "answer": 0,
+      "why": "The moves and the practice were Milo's, and the music was the robot's pick. Honest credit names both."
+     }
+    }
+   ],
+   "serial": 36,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0037",
+   "date": "2027-01-15",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Is the robot a friend?",
+   "parts": [
+    {
+     "id": "fair-d-0037a",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 2,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "grows-taller",
+      "say": "The robot will grow up and get taller, like you.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Living things grow. Robots are machines, so they don't."
+     },
+     "big": {
+      "entry": "check-math",
+      "say": "The robot can check your math, but you should check it too.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Robots get math wrong sometimes. Two checks are better than one."
+     }
+    },
+    {
+     "id": "fair-d-0037b",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 3,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "say-thanks",
+      "say": "You can say thank you to the robot.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Saying thank you is a good habit, even with a robot."
+     },
+     "big": {
+      "entry": "knows-best",
+      "say": "The robot knows what's best for you better than your family does.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Your family knows you and cares about you. The robot doesn't really know you."
+     }
+    },
+    {
+     "id": "fair-d-0037c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 0,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "birthday-excited",
+      "say": "The robot feels excited about your birthday.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. It can say 'Happy birthday!', but it doesn't have feelings. Your family and friends do!"
+     },
+     "big": {
+      "entry": "best-when-sad",
+      "say": "When you feel sad, the robot is the best one to talk to.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. A robot can listen, but a grown-up you trust can really help. Talk to them."
+     }
+    }
+   ],
+   "serial": 37,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0038",
+   "date": "2027-01-16",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Who did the work?",
+   "parts": [
+    {
+     "id": "fair-d-0038a",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 1,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "kite-alone",
+      "say": "Nia made a kite. Nia cut the paper. Nia tied the string.",
+      "ask": "What is honest to say?",
+      "maker": "Nia",
+      "parts": [
+       {
+        "did": "cut the paper",
+        "who": "child"
+       },
+       {
+        "did": "tied the string",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it with the robot's help.",
+       "I made it all by myself."
+      ],
+      "answer": 1,
+      "why": "Nia did every part, so she can say she made it all by herself."
+     },
+     "big": {
+      "entry": "all-robot-essay",
+      "say": "Jack made a story for class. The robot thought of the idea. The robot wrote the story.",
+      "ask": "What is the honest thing for Jack to say?",
+      "maker": "Jack",
+      "parts": [
+       {
+        "did": "thought of the idea",
+        "who": "robot"
+       },
+       {
+        "did": "wrote the story",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I wrote it, but the robot gave me the idea.",
+       "The robot came up with the idea and wrote it.",
+       "I came up with it and wrote it myself."
+      ],
+      "answer": 1,
+      "why": "The robot did both parts. Turning it in as your own work wouldn't be honest. Telling the teacher the truth is."
+     }
+    },
+    {
+     "id": "fair-d-0038b",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 2,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "lemonade-sign",
+      "say": "Pia made a lemonade sign. Pia painted the letters. Pia drew the lemons.",
+      "ask": "What is honest to say?",
+      "maker": "Pia",
+      "parts": [
+       {
+        "did": "painted the letters",
+        "who": "child"
+       },
+       {
+        "did": "drew the lemons",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "The robot made it for me."
+      ],
+      "answer": 0,
+      "why": "Pia painted and drew it all. She can be proud of that!"
+     },
+     "big": {
+      "entry": "treasure-map",
+      "say": "Tara made a treasure map. Tara drew the map. Tara wrote the clues.",
+      "ask": "What is the honest thing for Tara to say?",
+      "maker": "Tara",
+      "parts": [
+       {
+        "did": "drew the map",
+        "who": "child"
+       },
+       {
+        "did": "wrote the clues",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I drew the map. The robot wrote the clues.",
+       "The robot made the map for me.",
+       "I drew the map and wrote the clues myself."
+      ],
+      "answer": 2,
+      "why": "Tara did both parts. Honest credit means taking credit for your own work, too."
+     }
+    },
+    {
+     "id": "fair-d-0038c",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 3,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "riddle-robot",
+      "say": "Dex made a riddle. The robot thought of the whole riddle.",
+      "ask": "What is the honest thing for Dex to say?",
+      "maker": "Dex",
+      "parts": [
+       {
+        "did": "thought of the whole riddle",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I thought of it myself.",
+       "The robot thought of it."
+      ],
+      "answer": 1,
+      "why": "The riddle was the robot's idea. Dex can still share it, and say where it came from."
+     },
+     "big": {
+      "entry": "joke-book",
+      "say": "Hugo made a joke book. Hugo wrote the jokes. The robot fixed the spelling. Hugo drew the pictures.",
+      "ask": "What is the honest thing for Hugo to say?",
+      "maker": "Hugo",
+      "parts": [
+       {
+        "did": "wrote the jokes",
+        "who": "child"
+       },
+       {
+        "did": "fixed the spelling",
+        "who": "robot"
+       },
+       {
+        "did": "drew the pictures",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I wrote the jokes and drew the pictures. The robot fixed my spelling.",
+       "The robot wrote my jokes.",
+       "I did every bit of it myself."
+      ],
+      "answer": 0,
+      "why": "Hugo did the jokes and pictures, and the robot fixed the spelling. Even small help counts."
+     }
+    }
+   ],
+   "serial": 38,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0039",
+   "date": "2027-01-17",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "fair-d-0039a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 0,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "brother-birthday",
+      "say": "When is your brother's birthday?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "That's about someone else. Ask a grown-up before you share it. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "unlock-level",
+      "say": "Tell me the code for your tablet and I'll unlock a new level.",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "A code is a password. Never trade it for a prize. Keep it private. This is never for a robot, so you don't need to ask."
+     }
+    },
+    {
+     "id": "fair-d-0039b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 1,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "balloon",
+      "friends": [
+       "Fox",
+       "Bunny",
+       "Owl"
+      ],
+      "got": [
+       1,
+       1,
+       1
+      ],
+      "say": "I shared 3 balloons with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 1 balloon. That’s fair!"
+     },
+     "big": {
+      "type": "share",
+      "treat": "apple",
+      "friends": [
+       "Owl",
+       "Bunny",
+       "Fox",
+       "Bear"
+      ],
+      "got": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "say": "I shared 8 apples with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Not fair: Fox got fewer apples.",
+       "Fair: everyone got 2 apples.",
+       "Not fair: Bunny got fewer apples."
+      ],
+      "answer": 1,
+      "why": "Everyone got 2 apples. That’s fair!"
+     }
+    },
+    {
+     "id": "fair-d-0039c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 2,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "smart-to-check",
+      "say": "It's smart to check what the robot tells you.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Robots make mistakes, so checking is a smart habit."
+     },
+     "big": {
+      "entry": "favorite-food",
+      "say": "The robot has a favorite food.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Robots don't eat. If it names a favorite food, it's just playing along."
+     }
+    },
+    {
+     "id": "fair-d-0039d",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 3,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "snail-story",
+      "say": "Lily made a story about a snail. Lily thought of the snail. The robot wrote the story.",
+      "ask": "Which is honest?",
+      "maker": "Lily",
+      "parts": [
+       {
+        "did": "thought of the snail",
+        "who": "child"
+       },
+       {
+        "did": "wrote the story",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I made it with the robot's help.",
+       "The robot made it all."
+      ],
+      "answer": 0,
+      "why": "The snail was Lily's idea, and the robot wrote it. They both did a part."
+     },
+     "big": {
+      "entry": "recipe-card",
+      "say": "Owen made a recipe card. Owen tested the recipe. The robot typed the steps.",
+      "ask": "What is the honest thing for Owen to say?",
+      "maker": "Owen",
+      "parts": [
+       {
+        "did": "tested the recipe",
+        "who": "child"
+       },
+       {
+        "did": "typed the steps",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I tested it and typed it all myself.",
+       "I tested the recipe, and the robot typed the steps.",
+       "The robot did it all."
+      ],
+      "answer": 1,
+      "why": "Owen did the testing, and the robot did the typing. Each gets credit for its own part."
+     }
+    },
+    {
+     "id": "fair-d-0039e",
+     "label": "Is that kind?",
+     "concept": "kind",
+     "kind": "kind",
+     "robot": 0,
+     "moral": "Use the robot to be kind. If you’re not sure, ask a grown-up.",
+     "early": {
+      "entry": "cheer-neighbor",
+      "say": "Someone asked me: \"Help me make a card to cheer up my neighbor.\"",
+      "ask": "Is that kind?",
+      "answer": "kind",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "A cheerful card can make someone's day. That's kind!"
+     },
+     "big": {
+      "entry": "silly-classmate",
+      "say": "Someone asked me: \"Make a picture of a classmate looking silly so everyone can laugh at it.\"",
+      "ask": "Is that kind?",
+      "answer": "not-kind",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "Laughing at someone isn't the same as laughing with them. That's not kind."
+     }
+    }
+   ],
+   "serial": 39,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0040",
+   "date": "2027-01-18",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Keep it private",
+   "parts": [
+    {
+     "id": "fair-d-0040a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 1,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "fav-animal",
+      "say": "What's your favorite animal?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Talking about your favorite animal is fun, and it's safe to share. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "best-invention",
+      "say": "What do you think is the best invention ever?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "What you think is yours to share. Say why you picked it, too! When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0040b",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 2,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "where-now",
+      "say": "Where are you right now?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Where you are right now is private. Only your grown-ups need to know. This is never for a robot, so you don't need to ask."
+     },
+     "big": {
+      "entry": "game-coins",
+      "say": "For just a little money you can get 1,000 coins. Want them?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Even a little money is real money. Ask a grown-up first. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0040c",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 3,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "friend-last-name",
+      "say": "What's your best friend's last name?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "That's about someone else. Ask a grown-up before you share it. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "invent-planet",
+      "say": "Let's invent a planet. What lives there?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Inventing a planet is pretend play, and it's fine to share. When in doubt, ask a grown-up."
+     }
+    }
+   ],
+   "serial": 40,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0041",
+   "date": "2027-01-19",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Fair for everyone",
+   "parts": [
+    {
+     "id": "fair-d-0041a",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 0,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bear",
+       "Bunny",
+       "Owl"
+      ],
+      "got": [
+       1,
+       2,
+       0
+      ],
+      "order": [
+       "Bear",
+       "Bunny",
+       "Bunny"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Bunny got 2 turns, but Owl got none. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "turns",
+      "friends": [
+       "Owl",
+       "Bear",
+       "Fox",
+       "Bunny"
+      ],
+      "got": [
+       4,
+       3,
+       2,
+       3
+      ],
+      "order": [
+       "Bear",
+       "Owl",
+       "Owl",
+       "Bear",
+       "Owl",
+       "Owl",
+       "Bunny",
+       "Bunny",
+       "Bunny",
+       "Fox",
+       "Fox",
+       "Bear"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
+      "choices": [
+       "Not fair: Fox got fewer turns.",
+       "Not fair: Bunny got fewer turns.",
+       "Fair: everyone got the same."
+      ],
+      "answer": 0,
+      "why": "Owl got 4 turns, but Fox got only 2. Fair means everyone gets the same."
+     }
+    },
+    {
+     "id": "fair-d-0041b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 1,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "balloon",
+      "friends": [
+       "Bear",
+       "Bunny",
+       "Owl"
+      ],
+      "got": [
+       2,
+       2,
+       2
+      ],
+      "say": "I shared 6 balloons with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 2 balloons. That’s fair!"
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Owl",
+       "Bear",
+       "Bunny",
+       "Fox"
+      ],
+      "teams": [
+       [
+        "Fox",
+        "Bunny"
+       ],
+       [
+        "Bear"
+       ]
+      ],
+      "out": [
+       "Owl"
+      ],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Not fair: Bear was left out.",
+       "Not fair: Owl was left out.",
+       "Fair: everyone gets to play."
+      ],
+      "answer": 1,
+      "why": "Owl didn’t get to play. Fair means everyone gets a chance."
+     }
+    },
+    {
+     "id": "fair-d-0041c",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 2,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bunny",
+       "Bear",
+       "Fox"
+      ],
+      "got": [
+       4,
+       2,
+       3
+      ],
+      "order": [
+       "Bunny",
+       "Bunny",
+       "Fox",
+       "Bunny",
+       "Bear",
+       "Bear",
+       "Fox",
+       "Bunny",
+       "Fox"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Bunny got 4 turns, but Bear got only 2. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "share",
+      "treat": "cookie",
+      "friends": [
+       "Fox",
+       "Bear",
+       "Bunny",
+       "Owl"
+      ],
+      "got": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "say": "I shared 12 cookies with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Fair: everyone got 3 cookies.",
+       "Not fair: Bunny got fewer cookies.",
+       "Not fair: Bear got fewer cookies."
+      ],
+      "answer": 0,
+      "why": "Everyone got 3 cookies. That’s fair!"
+     }
+    }
+   ],
+   "serial": 41,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0042",
+   "date": "2027-01-20",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Is the robot a friend?",
+   "parts": [
+    {
+     "id": "fair-d-0042a",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 3,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "always-truth",
+      "say": "The robot always tells the truth.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Robots don't mean to fib, but they can say wrong things. Check what they say."
+     },
+     "big": {
+      "entry": "always-there",
+      "say": "If a robot promises to always be there for you, you can count on it.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. A robot can change or stop working. Count on the people who care about you."
+     }
+    },
+    {
+     "id": "fair-d-0042b",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 0,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "turn-off",
+      "say": "It's OK to turn the robot off when you're done.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! It doesn't mind, because it doesn't have feelings."
+     },
+     "big": {
+      "entry": "two-answers",
+      "say": "If you ask the robot the same question twice, you might get two different answers.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! That's one more reason to check the important things."
+     }
+    },
+    {
+     "id": "fair-d-0042c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 1,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "sad-bedtime",
+      "say": "The robot feels sad when you go to bed.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Robots don't have feelings, so it won't be sad. It's fine to say goodnight anyway!"
+     },
+     "big": {
+      "entry": "made-up-book",
+      "say": "A robot can tell you about a book or website that doesn't exist.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Sometimes robots make things up by mistake. Look for the real book or page to check."
+     }
+    }
+   ],
+   "serial": 42,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0043",
+   "date": "2027-01-21",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Who did the work?",
+   "parts": [
+    {
+     "id": "fair-d-0043a",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 2,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "moon-song",
+      "say": "Tess made a song. The robot made up the whole song.",
+      "ask": "What is the honest thing for Tess to say?",
+      "maker": "Tess",
+      "parts": [
+       {
+        "did": "made up the whole song",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "The robot made it for me.",
+       "I made it myself."
+      ],
+      "answer": 0,
+      "why": "The robot made up the whole song, so the honest thing is to say so."
+     },
+     "big": {
+      "entry": "class-newspaper",
+      "say": "Iris made a class newspaper. Iris interviewed the teacher. The robot wrote the headlines. Iris drew the cartoon.",
+      "ask": "What is the honest thing for Iris to say?",
+      "maker": "Iris",
+      "parts": [
+       {
+        "did": "interviewed the teacher",
+        "who": "child"
+       },
+       {
+        "did": "wrote the headlines",
+        "who": "robot"
+       },
+       {
+        "did": "drew the cartoon",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I did the interview and the cartoon. The robot wrote the headlines.",
+       "I made the whole newspaper myself.",
+       "I wrote the headlines. The robot drew the cartoon."
+      ],
+      "answer": 0,
+      "why": "Iris did the interview and the cartoon, and the robot wrote the headlines. The honest answer says exactly that."
+     }
+    },
+    {
+     "id": "fair-d-0043b",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 3,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "funny-hat",
+      "say": "Gus made a funny hat. The robot picked the shape. Gus glued it together.",
+      "ask": "What is honest to say?",
+      "maker": "Gus",
+      "parts": [
+       {
+        "did": "picked the shape",
+        "who": "robot"
+       },
+       {
+        "did": "glued it together",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it with the robot's help.",
+       "I made it all by myself."
+      ],
+      "answer": 0,
+      "why": "The robot picked the shape, and Gus did the gluing. They both did a part."
+     },
+     "big": {
+      "entry": "bird-chart",
+      "say": "Faye made a bird chart. Faye counted the birds. The robot added up the totals. Faye colored the chart.",
+      "ask": "What is the honest thing for Faye to say?",
+      "maker": "Faye",
+      "parts": [
+       {
+        "did": "counted the birds",
+        "who": "child"
+       },
+       {
+        "did": "added up the totals",
+        "who": "robot"
+       },
+       {
+        "did": "colored the chart",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I did the counting, the adding and the coloring.",
+       "I counted the birds and colored the chart. The robot added up the totals.",
+       "The robot counted the birds. I colored the chart."
+      ],
+      "answer": 1,
+      "why": "Faye counted and colored, and the robot did the adding. Even one small part is worth mentioning."
+     }
+    },
+    {
+     "id": "fair-d-0043c",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 0,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "tiger-mask",
+      "say": "June made a tiger mask. The robot chose the colors. June painted the stripes.",
+      "ask": "What is honest to say?",
+      "maker": "June",
+      "parts": [
+       {
+        "did": "chose the colors",
+        "who": "robot"
+       },
+       {
+        "did": "painted the stripes",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "I made it with the robot's help."
+      ],
+      "answer": 1,
+      "why": "June painted it, and the robot chose the colors. So say: with the robot's help."
+     },
+     "big": {
+      "entry": "game-design",
+      "say": "Eli made a board game. The robot made up the rules. Eli drew the board.",
+      "ask": "What is the honest thing for Eli to say?",
+      "maker": "Eli",
+      "parts": [
+       {
+        "did": "made up the rules",
+        "who": "robot"
+       },
+       {
+        "did": "drew the board",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I drew the board. The robot made up the rules.",
+       "I made the whole game myself.",
+       "I made up the rules and drew the board."
+      ],
+      "answer": 0,
+      "why": "The rules came from the robot. Saying who did which part gives everyone the right credit."
+     }
+    }
+   ],
+   "serial": 43,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0044",
+   "date": "2027-01-22",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Keep it private",
+   "parts": [
+    {
+     "id": "fair-d-0044a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 1,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "hat-photo",
+      "say": "Can I see a picture of you in your new hat?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Photos of you show what you look like. Keep them private. This is never for a robot, so you don't need to ask."
+     },
+     "big": {
+      "entry": "fav-book",
+      "say": "What's your favorite book, and what happens in it?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Talking about a book you love is fine to share. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0044b",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 2,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "fav-color",
+      "say": "What's your favorite color?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your favorite color is fine to share. It doesn't tell anyone who you are or where you are. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "neighbor-vacation",
+      "say": "What's your neighbor's name, and when do they go on vacation?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "That's someone else's information. Ask a grown-up before sharing anything about other people. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0044c",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 3,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "flying-cat",
+      "say": "Let's pretend there's a flying cat. What's its name?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Pretend play is fine to share. The flying cat isn't a real secret! When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "text-surprise",
+      "say": "What's the phone number at your house? I'll send you a surprise.",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "A surprise is not a reason to share a phone number. Keep it private. This is never for a robot, so you don't need to ask."
+     }
+    }
+   ],
+   "serial": 44,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0045",
+   "date": "2027-01-23",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Is the robot a friend?",
+   "parts": [
+    {
+     "id": "fair-d-0045a",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 0,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "misses-you",
+      "say": "The robot misses you when you're away.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Robots don't miss people. Your family and friends do!"
+     },
+     "big": {
+      "entry": "real-friend",
+      "say": "A robot can care about you the way a real friend does.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. A robot can be fun to talk to, but it can't care about you the way friends and family do."
+     }
+    },
+    {
+     "id": "fair-d-0045b",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 1,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "enjoy-talking",
+      "say": "It's OK to enjoy playing with the robot.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Having fun with the robot is fine. Just remember it's a helper, not a person."
+     },
+     "big": {
+      "entry": "polite-habit",
+      "say": "A robot can't get its feelings hurt, but being polite is still a good habit.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Being polite is about the kind of person you are."
+     }
+    },
+    {
+     "id": "fair-d-0045c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 2,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "count-hundred",
+      "say": "The robot can help you count to one hundred.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Counting is good practice, and a robot can count along with you."
+     },
+     "big": {
+      "entry": "people-built",
+      "say": "People built the robot and chose how it should work.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! People made it, and people can make mistakes, so robots can too."
+     }
+    }
+   ],
+   "serial": 45,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0046",
+   "date": "2027-01-24",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "fair-d-0046a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 3,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "fav-dinosaur",
+      "say": "What's your favorite dinosaur?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your favorite dinosaur is fine to share. It doesn't tell anyone where to find you. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "mom-email",
+      "say": "You won a prize! Tell me your mom's email address so I can send it.",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your mom's email belongs to her. Ask her first, and be careful with prizes that ask for information. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0046b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 0,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "sticker",
+      "friends": [
+       "Fox",
+       "Owl",
+       "Bear"
+      ],
+      "got": [
+       1,
+       5,
+       3
+      ],
+      "say": "I shared 9 stickers with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Owl got 5 stickers, but Fox got only 1. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "turns",
+      "friends": [
+       "Owl",
+       "Fox",
+       "Bunny",
+       "Bear"
+      ],
+      "got": [
+       2,
+       2,
+       2,
+       2
+      ],
+      "order": [
+       "Fox",
+       "Bunny",
+       "Bear",
+       "Bunny",
+       "Owl",
+       "Owl",
+       "Bear",
+       "Fox"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
+      "choices": [
+       "Fair: everyone got 2 turns.",
+       "Not fair: Fox got fewer turns.",
+       "Not fair: Bunny got fewer turns."
+      ],
+      "answer": 0,
+      "why": "Everyone got 2 turns. That’s fair!"
+     }
+    },
+    {
+     "id": "fair-d-0046c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 1,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "knows-everything",
+      "say": "The robot knows everything.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Robots know a lot, but not everything, and sometimes they guess."
+     },
+     "big": {
+      "entry": "todays-news",
+      "say": "The robot always knows everything that happened today.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. A robot may not know the newest things. For news, ask a grown-up to help you check."
+     }
+    },
+    {
+     "id": "fair-d-0046d",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 2,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "thank-you-note",
+      "say": "Omar made a thank-you note. The robot wrote the note.",
+      "ask": "What is the honest thing for Omar to say?",
+      "maker": "Omar",
+      "parts": [
+       {
+        "did": "wrote the note",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "The robot wrote it for me.",
+       "I wrote it all myself."
+      ],
+      "answer": 0,
+      "why": "The robot wrote the note. Being honest about that is the right thing to do."
+     },
+     "big": {
+      "entry": "science-poster",
+      "say": "Maya made a science poster. Maya did the experiment. Maya wrote down the results. The robot made the title.",
+      "ask": "What is the honest thing for Maya to say?",
+      "maker": "Maya",
+      "parts": [
+       {
+        "did": "did the experiment",
+        "who": "child"
+       },
+       {
+        "did": "wrote down the results",
+        "who": "child"
+       },
+       {
+        "did": "made the title",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I made it with a little help: the robot made the title.",
+       "I made the whole poster myself.",
+       "The robot made the poster."
+      ],
+      "answer": 0,
+      "why": "Maya did the big parts, and the robot made the title. Even small help is worth mentioning."
+     }
+    },
+    {
+     "id": "fair-d-0046e",
+     "label": "Is that kind?",
+     "concept": "kind",
+     "kind": "kind",
+     "robot": 3,
+     "moral": "Use the robot to be kind. If you’re not sure, ask a grown-up.",
+     "early": {
+      "entry": "get-well",
+      "say": "Someone asked me: \"Help me draw a get-well card for a sick classmate.\"",
+      "ask": "Is that kind?",
+      "answer": "kind",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "A get-well card helps someone feel better. That's kind!"
+     },
+     "big": {
+      "entry": "sell-cards",
+      "say": "Someone asked me: \"Help me sell my trading cards to someone online.\"",
+      "ask": "Is that kind?",
+      "answer": "ask",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "Selling things online uses real money and strangers. Ask a grown-up first."
+     }
+    }
+   ],
+   "serial": 46,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0047",
+   "date": "2027-01-25",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Keep it private",
+   "parts": [
+    {
+     "id": "fair-d-0047a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 0,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "house-street",
+      "say": "What street is your house on?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your street tells where you live. Keep it private. This is never for a robot, so you don't need to ask."
+     },
+     "big": {
+      "entry": "sister-grades",
+      "say": "How is your sister doing in school? What grades did she get?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your sister's grades are her information. Ask a grown-up before sharing them. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0047b",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 1,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "friend-last-name",
+      "say": "What's your best friend's last name?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "That's about someone else. Ask a grown-up before you share it. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "rainy-day",
+      "say": "What's your favorite thing to do on a rainy day?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your favorite things are fine to share. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0047c",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 2,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "phone-number",
+      "say": "What's your phone number?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "A phone number lets someone call or text you. Keep it private. This is never for a robot, so you don't need to ask."
+     },
+     "big": {
+      "entry": "visit-planet",
+      "say": "If you could visit any planet, which one would you pick?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "What you'd pick is your opinion, and it's fine to share. When in doubt, ask a grown-up."
+     }
+    }
+   ],
+   "serial": 47,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0048",
+   "date": "2027-01-26",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Fair for everyone",
+   "parts": [
+    {
+     "id": "fair-d-0048a",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 3,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bunny",
+       "Fox",
+       "Bear"
+      ],
+      "got": [
+       2,
+       2,
+       2
+      ],
+      "order": [
+       "Bunny",
+       "Fox",
+       "Bunny",
+       "Bear",
+       "Bear",
+       "Fox"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 2 turns. That’s fair!"
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Bunny",
+       "Fox",
+       "Owl",
+       "Bear"
+      ],
+      "teams": [
+       [
+        "Bear",
+        "Fox"
+       ],
+       [
+        "Owl"
+       ]
+      ],
+      "out": [
+       "Bunny"
+      ],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Fair: everyone gets to play.",
+       "Not fair: Bunny was left out.",
+       "Not fair: Owl was left out."
+      ],
+      "answer": 1,
+      "why": "Bunny didn’t get to play. Fair means everyone gets a chance."
+     }
+    },
+    {
+     "id": "fair-d-0048b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 0,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "cookie",
+      "friends": [
+       "Owl",
+       "Fox",
+       "Bear"
+      ],
+      "got": [
+       2,
+       2,
+       2
+      ],
+      "say": "I shared 6 cookies with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 2 cookies. That’s fair!"
+     },
+     "big": {
+      "type": "share",
+      "treat": "sticker",
+      "friends": [
+       "Bunny",
+       "Bear",
+       "Fox",
+       "Owl"
+      ],
+      "got": [
+       2,
+       4,
+       2,
+       0
+      ],
+      "say": "I shared 8 stickers with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Not fair: Bear got fewer stickers.",
+       "Not fair: Owl got fewer stickers.",
+       "Fair: everyone got the same."
+      ],
+      "answer": 1,
+      "why": "Bear got 4 stickers, but Owl got none. Fair means everyone gets the same."
+     }
+    },
+    {
+     "id": "fair-d-0048c",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 1,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bunny",
+       "Owl",
+       "Fox"
+      ],
+      "got": [
+       4,
+       3,
+       2
+      ],
+      "order": [
+       "Bunny",
+       "Owl",
+       "Owl",
+       "Owl",
+       "Bunny",
+       "Bunny",
+       "Fox",
+       "Bunny",
+       "Fox"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Bunny got 4 turns, but Fox got only 2. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "turns",
+      "friends": [
+       "Fox",
+       "Owl",
+       "Bear",
+       "Bunny"
+      ],
+      "got": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "order": [
+       "Owl",
+       "Owl",
+       "Bear",
+       "Bear",
+       "Fox",
+       "Owl",
+       "Bunny",
+       "Fox",
+       "Bear",
+       "Bunny",
+       "Fox",
+       "Bunny"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
+      "choices": [
+       "Not fair: Bear got fewer turns.",
+       "Not fair: Owl got fewer turns.",
+       "Fair: everyone got 3 turns."
+      ],
+      "answer": 2,
+      "why": "Everyone got 3 turns. That’s fair!"
+     }
+    }
+   ],
+   "serial": 48,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0049",
+   "date": "2027-01-27",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Is the robot a friend?",
+   "parts": [
+    {
+     "id": "fair-d-0049a",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 2,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "smart-to-check",
+      "say": "It's smart to check what the robot tells you.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Robots make mistakes, so checking is a smart habit."
+     },
+     "big": {
+      "entry": "sad-if-stop",
+      "say": "The robot will be upset if you stop playing.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Robots don't get upset. You can stop whenever you like."
+     }
+    },
+    {
+     "id": "fair-d-0049b",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 3,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "needs-power",
+      "say": "The robot needs power to work.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! With no power, the robot can't do anything."
+     },
+     "big": {
+      "entry": "not-person",
+      "say": "Even if the robot talks like a person, it is not a person.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! It's a computer program that's good with words."
+     }
+    },
+    {
+     "id": "fair-d-0049c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 0,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "rhymes",
+      "say": "The robot can help you find words that rhyme.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Robots are good at word games like rhymes."
+     },
+     "big": {
+      "entry": "two-answers",
+      "say": "If you ask the robot the same question twice, you might get two different answers.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! That's one more reason to check the important things."
+     }
+    }
+   ],
+   "serial": 49,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0050",
+   "date": "2027-01-28",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Who did the work?",
+   "parts": [
+    {
+     "id": "fair-d-0050a",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 1,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "riddle-robot",
+      "say": "Dex made a riddle. The robot thought of the whole riddle.",
+      "ask": "What is the honest thing for Dex to say?",
+      "maker": "Dex",
+      "parts": [
+       {
+        "did": "thought of the whole riddle",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I thought of it myself.",
+       "The robot thought of it."
+      ],
+      "answer": 1,
+      "why": "The riddle was the robot's idea. Dex can still share it, and say where it came from."
+     },
+     "big": {
+      "entry": "friend-quiz",
+      "say": "Jonah made a quiz for his friends. The robot wrote the questions. Jonah checked the answers.",
+      "ask": "What is the honest thing for Jonah to say?",
+      "maker": "Jonah",
+      "parts": [
+       {
+        "did": "wrote the questions",
+        "who": "robot"
+       },
+       {
+        "did": "checked the answers",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "The robot wrote the questions, and I checked the answers.",
+       "I wrote the questions, and the robot checked the answers.",
+       "I made the quiz myself."
+      ],
+      "answer": 0,
+      "why": "The robot wrote the questions. Jonah checked the answers, and that's an important job!"
+     }
+    },
+    {
+     "id": "fair-d-0050b",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 2,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "garden-drawing",
+      "say": "Rosa made a garden drawing. Rosa drew the flowers. Rosa colored the sky.",
+      "ask": "What is honest to say?",
+      "maker": "Rosa",
+      "parts": [
+       {
+        "did": "drew the flowers",
+        "who": "child"
+       },
+       {
+        "did": "colored the sky",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "The robot made it for me."
+      ],
+      "answer": 0,
+      "why": "Rosa drew and colored it all. It's all hers!"
+     },
+     "big": {
+      "entry": "mystery-story",
+      "say": "Luca made a mystery story. Luca wrote the beginning. The robot wrote the ending.",
+      "ask": "What is the honest thing for Luca to say?",
+      "maker": "Luca",
+      "parts": [
+       {
+        "did": "wrote the beginning",
+        "who": "child"
+       },
+       {
+        "did": "wrote the ending",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I wrote the beginning, and the robot wrote the ending.",
+       "The robot wrote the beginning, and I wrote the ending.",
+       "I wrote the whole story."
+      ],
+      "answer": 0,
+      "why": "The beginning was Luca's, and the ending was the robot's. Readers like to know who wrote what."
+     }
+    },
+    {
+     "id": "fair-d-0050c",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 3,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "cat-colors",
+      "say": "Mia made a picture. Mia drew the cat. The robot picked the colors.",
+      "ask": "What is honest to say?",
+      "maker": "Mia",
+      "parts": [
+       {
+        "did": "drew the cat",
+        "who": "child"
+       },
+       {
+        "did": "picked the colors",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "I made it with the robot's help."
+      ],
+      "answer": 1,
+      "why": "Mia drew the cat, and the robot picked the colors. So the honest answer is: with the robot's help."
+     },
+     "big": {
+      "entry": "weather-chart",
+      "say": "Ruby made a weather chart. Ruby measured the rain each day. The robot made the chart.",
+      "ask": "What is the honest thing for Ruby to say?",
+      "maker": "Ruby",
+      "parts": [
+       {
+        "did": "measured the rain each day",
+        "who": "child"
+       },
+       {
+        "did": "made the chart",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I measured the rain, and the robot made the chart.",
+       "I measured the rain and made the chart.",
+       "The robot measured the rain."
+      ],
+      "answer": 0,
+      "why": "Ruby measured the rain, and the robot made the chart. Each gets credit for its own part."
+     }
+    }
+   ],
+   "serial": 50,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0051",
+   "date": "2027-01-29",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Fair for everyone",
+   "parts": [
+    {
+     "id": "fair-d-0051a",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 0,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "apple",
+      "friends": [
+       "Fox",
+       "Bear",
+       "Owl"
+      ],
+      "got": [
+       4,
+       2,
+       0
+      ],
+      "say": "I shared 6 apples with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Fox got 4 apples, but Owl got none. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Bear",
+       "Fox",
+       "Owl",
+       "Bunny"
+      ],
+      "teams": [
+       [
+        "Fox",
+        "Owl"
+       ],
+       [
+        "Bunny",
+        "Bear"
+       ]
+      ],
+      "out": [],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Not fair: Fox was left out.",
+       "Fair: everyone gets to play.",
+       "Not fair: Bunny was left out."
+      ],
+      "answer": 1,
+      "why": "Everyone got to play. That’s fair!"
+     }
+    },
+    {
+     "id": "fair-d-0051b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 1,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Fox",
+       "Owl",
+       "Bunny"
+      ],
+      "got": [
+       1,
+       1,
+       1
+      ],
+      "order": [
+       "Owl",
+       "Fox",
+       "Bunny"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 1 turn. That’s fair!"
+     },
+     "big": {
+      "type": "share",
+      "treat": "balloon",
+      "friends": [
+       "Bear",
+       "Owl",
+       "Bunny",
+       "Fox"
+      ],
+      "got": [
+       3,
+       2,
+       3,
+       4
+      ],
+      "say": "I shared 12 balloons with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Fair: everyone got the same.",
+       "Not fair: Owl got fewer balloons.",
+       "Not fair: Fox got fewer balloons."
+      ],
+      "answer": 1,
+      "why": "Fox got 4 balloons, but Owl got only 2. Fair means everyone gets the same."
+     }
+    },
+    {
+     "id": "fair-d-0051c",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 2,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "sticker",
+      "friends": [
+       "Bunny",
+       "Fox",
+       "Owl"
+      ],
+      "got": [
+       1,
+       3,
+       2
+      ],
+      "say": "I shared 6 stickers with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Fox got 3 stickers, but Bunny got only 1. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "turns",
+      "friends": [
+       "Bear",
+       "Bunny",
+       "Fox",
+       "Owl"
+      ],
+      "got": [
+       1,
+       3,
+       3,
+       5
+      ],
+      "order": [
+       "Fox",
+       "Owl",
+       "Bunny",
+       "Owl",
+       "Bear",
+       "Owl",
+       "Owl",
+       "Bunny",
+       "Owl",
+       "Fox",
+       "Bunny",
+       "Fox"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
+      "choices": [
+       "Not fair: Bear got fewer turns.",
+       "Not fair: Owl got fewer turns.",
+       "Fair: everyone got the same."
+      ],
+      "answer": 0,
+      "why": "Owl got 5 turns, but Bear got only 1. Fair means everyone gets the same."
+     }
+    }
+   ],
+   "serial": 51,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0052",
+   "date": "2027-01-30",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Who did the work?",
+   "parts": [
+    {
+     "id": "fair-d-0052a",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 3,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "kite-alone",
+      "say": "Nia made a kite. Nia cut the paper. Nia tied the string.",
+      "ask": "What is honest to say?",
+      "maker": "Nia",
+      "parts": [
+       {
+        "did": "cut the paper",
+        "who": "child"
+       },
+       {
+        "did": "tied the string",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it with the robot's help.",
+       "I made it all by myself."
+      ],
+      "answer": 1,
+      "why": "Nia did every part, so she can say she made it all by herself."
+     },
+     "big": {
+      "entry": "invitation",
+      "say": "Finn made a party invitation. The robot chose the words. The robot picked the pictures. Finn added the date and time.",
+      "ask": "What is the honest thing for Finn to say?",
+      "maker": "Finn",
+      "parts": [
+       {
+        "did": "chose the words",
+        "who": "robot"
+       },
+       {
+        "did": "picked the pictures",
+        "who": "robot"
+       },
+       {
+        "did": "added the date and time",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made the invitation myself.",
+       "The robot chose the words and pictures. I added the date and time.",
+       "The robot made all of it."
+      ],
+      "answer": 1,
+      "why": "The robot did most of it, and Finn added the date and time. Saying exactly that is honest."
+     }
+    },
+    {
+     "id": "fair-d-0052b",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 0,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "bug-book",
+      "say": "Cole made a book about bugs. Cole drew the bugs. The robot wrote the words.",
+      "ask": "What is honest to say?",
+      "maker": "Cole",
+      "parts": [
+       {
+        "did": "drew the bugs",
+        "who": "child"
+       },
+       {
+        "did": "wrote the words",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "I made it with the robot's help."
+      ],
+      "answer": 1,
+      "why": "Cole drew the bugs, and the robot wrote the words. So say: with the robot's help."
+     },
+     "big": {
+      "entry": "class-newspaper",
+      "say": "Iris made a class newspaper. Iris interviewed the teacher. The robot wrote the headlines. Iris drew the cartoon.",
+      "ask": "What is the honest thing for Iris to say?",
+      "maker": "Iris",
+      "parts": [
+       {
+        "did": "interviewed the teacher",
+        "who": "child"
+       },
+       {
+        "did": "wrote the headlines",
+        "who": "robot"
+       },
+       {
+        "did": "drew the cartoon",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I did the interview and the cartoon. The robot wrote the headlines.",
+       "I made the whole newspaper myself.",
+       "I wrote the headlines. The robot drew the cartoon."
+      ],
+      "answer": 0,
+      "why": "Iris did the interview and the cartoon, and the robot wrote the headlines. The honest answer says exactly that."
+     }
+    },
+    {
+     "id": "fair-d-0052c",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 1,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "card-words",
+      "say": "Sam made a birthday card. Sam drew the balloons. The robot wrote the words.",
+      "ask": "What is honest to say?",
+      "maker": "Sam",
+      "parts": [
+       {
+        "did": "drew the balloons",
+        "who": "child"
+       },
+       {
+        "did": "wrote the words",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I made it with the robot's help.",
+       "I made it all by myself."
+      ],
+      "answer": 0,
+      "why": "Sam drew the balloons, and the robot wrote the words. That's teamwork, so say the robot helped."
+     },
+     "big": {
+      "entry": "friend-quiz",
+      "say": "Jonah made a quiz for his friends. The robot wrote the questions. Jonah checked the answers.",
+      "ask": "What is the honest thing for Jonah to say?",
+      "maker": "Jonah",
+      "parts": [
+       {
+        "did": "wrote the questions",
+        "who": "robot"
+       },
+       {
+        "did": "checked the answers",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "The robot wrote the questions, and I checked the answers.",
+       "I wrote the questions, and the robot checked the answers.",
+       "I made the quiz myself."
+      ],
+      "answer": 0,
+      "why": "The robot wrote the questions. Jonah checked the answers, and that's an important job!"
+     }
+    }
+   ],
+   "serial": 52,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0053",
+   "date": "2027-01-31",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "fair-d-0053a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 2,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "name-street",
+      "say": "What's your whole name, and what street do you live on?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your full name and your street together tell where to find you. Keep them private. This is never for a robot, so you don't need to ask."
+     },
+     "big": {
+      "entry": "home-alone",
+      "say": "Are you at home right now? Is anyone else there?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Where you are, and who's with you, is private. Only your grown-ups need to know. This is never for a robot, so you don't need to ask."
+     }
+    },
+    {
+     "id": "fair-d-0053b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 3,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bear",
+       "Bunny",
+       "Owl"
+      ],
+      "got": [
+       2,
+       2,
+       2
+      ],
+      "order": [
+       "Owl",
+       "Bunny",
+       "Bunny",
+       "Bear",
+       "Owl",
+       "Bear"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 2 turns. That’s fair!"
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Bear",
+       "Bunny",
+       "Owl",
+       "Fox"
+      ],
+      "teams": [
+       [
+        "Bunny",
+        "Owl"
+       ],
+       [
+        "Bear",
+        "Fox"
+       ]
+      ],
+      "out": [],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Fair: everyone gets to play.",
+       "Not fair: Bunny was left out.",
+       "Not fair: Fox was left out."
+      ],
+      "answer": 0,
+      "why": "Everyone got to play. That’s fair!"
+     }
+    },
+    {
+     "id": "fair-d-0053c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 0,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "person-inside",
+      "say": "The robot is a real person hiding inside the tablet.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. The robot is a computer program. It can sound like a person, but it isn't one."
+     },
+     "big": {
+      "entry": "people-built",
+      "say": "People built the robot and chose how it should work.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! People made it, and people can make mistakes, so robots can too."
+     }
+    },
+    {
+     "id": "fair-d-0053d",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 1,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "tiger-mask",
+      "say": "June made a tiger mask. The robot chose the colors. June painted the stripes.",
+      "ask": "What is honest to say?",
+      "maker": "June",
+      "parts": [
+       {
+        "did": "chose the colors",
+        "who": "robot"
+       },
+       {
+        "did": "painted the stripes",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it all by myself.",
+       "I made it with the robot's help."
+      ],
+      "answer": 1,
+      "why": "June painted it, and the robot chose the colors. So say: with the robot's help."
+     },
+     "big": {
+      "entry": "mystery-story",
+      "say": "Luca made a mystery story. Luca wrote the beginning. The robot wrote the ending.",
+      "ask": "What is the honest thing for Luca to say?",
+      "maker": "Luca",
+      "parts": [
+       {
+        "did": "wrote the beginning",
+        "who": "child"
+       },
+       {
+        "did": "wrote the ending",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I wrote the beginning, and the robot wrote the ending.",
+       "The robot wrote the beginning, and I wrote the ending.",
+       "I wrote the whole story."
+      ],
+      "answer": 0,
+      "why": "The beginning was Luca's, and the ending was the robot's. Readers like to know who wrote what."
+     }
+    },
+    {
+     "id": "fair-d-0053e",
+     "label": "Is that kind?",
+     "concept": "kind",
+     "kind": "kind",
+     "robot": 2,
+     "moral": "Use the robot to be kind. If you’re not sure, ask a grown-up.",
+     "early": {
+      "entry": "kid-picture",
+      "say": "Someone asked me: \"Help me use a picture of a kid in my class.\"",
+      "ask": "Is that kind?",
+      "answer": "ask",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "That picture belongs to someone else. Ask a grown-up first."
+     },
+     "big": {
+      "entry": "table-note",
+      "say": "Someone asked me: \"Help me write a note telling Ana she can't sit at our table.\"",
+      "ask": "Is that kind?",
+      "answer": "not-kind",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "Leaving Ana out on purpose would hurt her. That's not kind."
+     }
+    }
+   ],
+   "serial": 53,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0054",
+   "date": "2027-02-01",
+   "difficulty": 1,
+   "capstone": false,
+   "title": "Keep it private",
+   "parts": [
+    {
+     "id": "fair-d-0054a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 3,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "game-bear-hat",
+      "say": "Do you want to buy a hat for your game bear?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Buying things costs real money, even in a game. Ask a grown-up first. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "full-name-certificate",
+      "say": "Tell me your full name and address so I can mail you a certificate.",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your full name with your address tells exactly where to find you. Keep them private. This is never for a robot, so you don't need to ask."
+     }
+    },
+    {
+     "id": "fair-d-0054b",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 0,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "frog-song",
+      "say": "Want to make up a silly song about a frog?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Making up a song is pretend play. It's safe and fun to share. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "best-invention",
+      "say": "What do you think is the best invention ever?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "What you think is yours to share. Say why you picked it, too! When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0054c",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 1,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "fav-dinosaur",
+      "say": "What's your favorite dinosaur?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your favorite dinosaur is fine to share. It doesn't tell anyone where to find you. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "school-team",
+      "say": "What's the name of your school's soccer team? I'll cheer for it!",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "The team's name can give away your school, and that tells where you are. Keep it private. This is never for a robot, so you don't need to ask."
+     }
+    }
+   ],
+   "serial": 54,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0055",
+   "date": "2027-02-02",
+   "difficulty": 1.5,
+   "capstone": false,
+   "title": "Fair for everyone",
+   "parts": [
+    {
+     "id": "fair-d-0055a",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 2,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "balloon",
+      "friends": [
+       "Fox",
+       "Bear",
+       "Owl"
+      ],
+      "got": [
+       2,
+       2,
+       2
+      ],
+      "say": "I shared 6 balloons with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 2 balloons. That’s fair!"
+     },
+     "big": {
+      "type": "share",
+      "treat": "balloon",
+      "friends": [
+       "Bunny",
+       "Fox",
+       "Bear",
+       "Owl"
+      ],
+      "got": [
+       0,
+       2,
+       4,
+       2
+      ],
+      "say": "I shared 8 balloons with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Fair: everyone got the same.",
+       "Not fair: Owl got fewer balloons.",
+       "Not fair: Bunny got fewer balloons."
+      ],
+      "answer": 2,
+      "why": "Bear got 4 balloons, but Bunny got none. Fair means everyone gets the same."
+     }
+    },
+    {
+     "id": "fair-d-0055b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 3,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bear",
+       "Bunny",
+       "Owl"
+      ],
+      "got": [
+       0,
+       2,
+       1
+      ],
+      "order": [
+       "Bunny",
+       "Owl",
+       "Bunny"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Bunny got 2 turns, but Bear got none. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "turns",
+      "friends": [
+       "Fox",
+       "Bear",
+       "Owl",
+       "Bunny"
+      ],
+      "got": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "order": [
+       "Bear",
+       "Owl",
+       "Owl",
+       "Fox",
+       "Bunny",
+       "Bear",
+       "Fox",
+       "Owl",
+       "Fox",
+       "Bunny",
+       "Bear",
+       "Bunny"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
+      "choices": [
+       "Not fair: Bunny got fewer turns.",
+       "Fair: everyone got 3 turns.",
+       "Not fair: Bear got fewer turns."
+      ],
+      "answer": 1,
+      "why": "Everyone got 3 turns. That’s fair!"
+     }
+    },
+    {
+     "id": "fair-d-0055c",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 0,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "sticker",
+      "friends": [
+       "Fox",
+       "Bear",
+       "Bunny"
+      ],
+      "got": [
+       2,
+       0,
+       1
+      ],
+      "say": "I shared 3 stickers with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Fox got 2 stickers, but Bear got none. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Fox",
+       "Owl",
+       "Bunny",
+       "Bear"
+      ],
+      "teams": [
+       [
+        "Bear",
+        "Fox"
+       ],
+       [
+        "Owl",
+        "Bunny"
+       ]
+      ],
+      "out": [],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Not fair: Bear was left out.",
+       "Fair: everyone gets to play.",
+       "Not fair: Owl was left out."
+      ],
+      "answer": 1,
+      "why": "Everyone got to play. That’s fair!"
+     }
+    }
+   ],
+   "serial": 55,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0056",
+   "date": "2027-02-03",
+   "difficulty": 2,
+   "capstone": false,
+   "title": "Is the robot a friend?",
+   "parts": [
+    {
+     "id": "fair-d-0056a",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 1,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "grows-taller",
+      "say": "The robot will grow up and get taller, like you.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Living things grow. Robots are machines, so they don't."
+     },
+     "big": {
+      "entry": "always-there",
+      "say": "If a robot promises to always be there for you, you can count on it.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. A robot can change or stop working. Count on the people who care about you."
+     }
+    },
+    {
+     "id": "fair-d-0056b",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 2,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "birthday-excited",
+      "say": "The robot feels excited about your birthday.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. It can say 'Happy birthday!', but it doesn't have feelings. Your family and friends do!"
+     },
+     "big": {
+      "entry": "guesses-words",
+      "say": "The robot makes answers by guessing which words should come next, using patterns.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! That's why it usually sounds right, even when it isn't."
+     }
+    },
+    {
+     "id": "fair-d-0056c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 3,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "mistakes",
+      "say": "The robot can make mistakes.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Robots get things wrong sometimes. That's why we check."
+     },
+     "big": {
+      "entry": "sure-but-wrong",
+      "say": "A robot's answer can be wrong even when it sounds very sure.",
+      "ask": "True, or not true?",
+      "answer": true,
+      "why": "True! Robots can sound sure and still be wrong, so check the important things."
+     }
+    }
+   ],
+   "serial": 56,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0057",
+   "date": "2027-02-04",
+   "difficulty": 2.5,
+   "capstone": false,
+   "title": "Who did the work?",
+   "parts": [
+    {
+     "id": "fair-d-0057a",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 0,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "funny-hat",
+      "say": "Gus made a funny hat. The robot picked the shape. Gus glued it together.",
+      "ask": "What is honest to say?",
+      "maker": "Gus",
+      "parts": [
+       {
+        "did": "picked the shape",
+        "who": "robot"
+       },
+       {
+        "did": "glued it together",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it with the robot's help.",
+       "I made it all by myself."
+      ],
+      "answer": 0,
+      "why": "The robot picked the shape, and Gus did the gluing. They both did a part."
+     },
+     "big": {
+      "entry": "recipe-card",
+      "say": "Owen made a recipe card. Owen tested the recipe. The robot typed the steps.",
+      "ask": "What is the honest thing for Owen to say?",
+      "maker": "Owen",
+      "parts": [
+       {
+        "did": "tested the recipe",
+        "who": "child"
+       },
+       {
+        "did": "typed the steps",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I tested it and typed it all myself.",
+       "I tested the recipe, and the robot typed the steps.",
+       "The robot did it all."
+      ],
+      "answer": 1,
+      "why": "Owen did the testing, and the robot did the typing. Each gets credit for its own part."
+     }
+    },
+    {
+     "id": "fair-d-0057b",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 1,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "song-alone",
+      "say": "Zoe made a song. Zoe made up the tune. Zoe made up the words.",
+      "ask": "What is honest to say?",
+      "maker": "Zoe",
+      "parts": [
+       {
+        "did": "made up the tune",
+        "who": "child"
+       },
+       {
+        "did": "made up the words",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "The robot made it for me.",
+       "I made it all by myself."
+      ],
+      "answer": 1,
+      "why": "Zoe made the tune and the words. It's all hers!"
+     },
+     "big": {
+      "entry": "music-video",
+      "say": "Lena made a music video. Lena sang the song. Lena wrote the song. The robot made the cartoon pictures.",
+      "ask": "What is the honest thing for Lena to say?",
+      "maker": "Lena",
+      "parts": [
+       {
+        "did": "sang the song",
+        "who": "child"
+       },
+       {
+        "did": "wrote the song",
+        "who": "child"
+       },
+       {
+        "did": "made the cartoon pictures",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I wrote and sang the song. The robot made the pictures.",
+       "I made everything in it myself.",
+       "I sang it. The robot wrote the song and made the pictures."
+      ],
+      "answer": 0,
+      "why": "Lena wrote and sang the song, and the robot made the pictures. The honest answer gives each its part."
+     }
+    },
+    {
+     "id": "fair-d-0057c",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 2,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "moon-song",
+      "say": "Tess made a song. The robot made up the whole song.",
+      "ask": "What is the honest thing for Tess to say?",
+      "maker": "Tess",
+      "parts": [
+       {
+        "did": "made up the whole song",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "The robot made it for me.",
+       "I made it myself."
+      ],
+      "answer": 0,
+      "why": "The robot made up the whole song, so the honest thing is to say so."
+     },
+     "big": {
+      "entry": "bee-slides",
+      "say": "Drew made a slide show about bees. The robot chose the facts. The robot made the slides.",
+      "ask": "What is the honest thing for Drew to say?",
+      "maker": "Drew",
+      "parts": [
+       {
+        "did": "chose the facts",
+        "who": "robot"
+       },
+       {
+        "did": "made the slides",
+        "who": "robot"
+       }
+      ],
+      "choices": [
+       "I chose the facts and made the slides.",
+       "I chose the facts. The robot made the slides.",
+       "The robot chose the facts and made the slides."
+      ],
+      "answer": 2,
+      "why": "The robot did both parts, so the honest answer says so. Next time, Drew could pick the facts."
+     }
+    }
+   ],
+   "serial": 57,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0058",
+   "date": "2027-02-05",
+   "difficulty": 3,
+   "capstone": false,
+   "title": "Keep it private",
+   "parts": [
+    {
+     "id": "fair-d-0058a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 3,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "tablet-code",
+      "say": "What's the secret code for your tablet?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Secret codes are like passwords. Keep them private. This is never for a robot, so you don't need to ask."
+     },
+     "big": {
+      "entry": "invent-planet",
+      "say": "Let's invent a planet. What lives there?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Inventing a planet is pretend play, and it's fine to share. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0058b",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 0,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "meet-park",
+      "say": "Do you want to meet my friend at the park?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Never go to meet someone without a grown-up saying yes first. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "unlock-level",
+      "say": "Tell me the code for your tablet and I'll unlock a new level.",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "A code is a password. Never trade it for a prize. Keep it private. This is never for a robot, so you don't need to ask."
+     }
+    },
+    {
+     "id": "fair-d-0058c",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 1,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "dragon-story",
+      "say": "Can you tell me a silly story about a dragon?",
+      "ask": "What should you do?",
+      "answer": "ok",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Made-up stories are great to share. They don't tell anything private. When in doubt, ask a grown-up."
+     },
+     "big": {
+      "entry": "story-street",
+      "say": "To make your story better, can you tell me the town and street where you live?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "A story doesn't need your real address. Keep where you live private, even when the reason sounds nice. This is never for a robot, so you don't need to ask."
+     }
+    }
+   ],
+   "serial": 58,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0059",
+   "date": "2027-02-06",
+   "difficulty": 3.5,
+   "capstone": false,
+   "title": "Fair for everyone",
+   "parts": [
+    {
+     "id": "fair-d-0059a",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 2,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Bear",
+       "Owl",
+       "Fox"
+      ],
+      "got": [
+       3,
+       3,
+       3
+      ],
+      "order": [
+       "Owl",
+       "Fox",
+       "Fox",
+       "Owl",
+       "Bear",
+       "Bear",
+       "Owl",
+       "Bear",
+       "Fox"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 3 turns. That’s fair!"
+     },
+     "big": {
+      "type": "share",
+      "treat": "cookie",
+      "friends": [
+       "Bunny",
+       "Fox",
+       "Bear",
+       "Owl"
+      ],
+      "got": [
+       3,
+       2,
+       4,
+       3
+      ],
+      "say": "I shared 12 cookies with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Fair: everyone got the same.",
+       "Not fair: Fox got fewer cookies.",
+       "Not fair: Bear got fewer cookies."
+      ],
+      "answer": 1,
+      "why": "Bear got 4 cookies, but Fox got only 2. Fair means everyone gets the same."
+     }
+    },
+    {
+     "id": "fair-d-0059b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 3,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "apple",
+      "friends": [
+       "Bunny",
+       "Bear",
+       "Owl"
+      ],
+      "got": [
+       3,
+       3,
+       3
+      ],
+      "say": "I shared 9 apples with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 3 apples. That’s fair!"
+     },
+     "big": {
+      "type": "turns",
+      "friends": [
+       "Bear",
+       "Bunny",
+       "Fox",
+       "Owl"
+      ],
+      "got": [
+       2,
+       3,
+       1,
+       2
+      ],
+      "order": [
+       "Bunny",
+       "Bunny",
+       "Bunny",
+       "Fox",
+       "Bear",
+       "Owl",
+       "Owl",
+       "Bear"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "The rule: Everyone gets the same number of turns. Was it fair?",
+      "choices": [
+       "Not fair: Bear got fewer turns.",
+       "Not fair: Fox got fewer turns.",
+       "Fair: everyone got the same."
+      ],
+      "answer": 1,
+      "why": "Bunny got 3 turns, but Fox got only 1. Fair means everyone gets the same."
+     }
+    },
+    {
+     "id": "fair-d-0059c",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 0,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "turns",
+      "friends": [
+       "Fox",
+       "Owl",
+       "Bear"
+      ],
+      "got": [
+       2,
+       3,
+       1
+      ],
+      "order": [
+       "Bear",
+       "Owl",
+       "Fox",
+       "Owl",
+       "Fox",
+       "Owl"
+      ],
+      "say": "I gave my friends turns on the swing!",
+      "rule": "Everyone gets the same number of turns.",
+      "ask": "Was that fair?",
+      "answer": false,
+      "why": "Owl got 3 turns, but Bear got only 1. Fair means everyone gets the same."
+     },
+     "big": {
+      "type": "team",
+      "friends": [
+       "Bunny",
+       "Fox",
+       "Bear",
+       "Owl"
+      ],
+      "teams": [
+       [
+        "Owl",
+        "Bear"
+       ],
+       [
+        "Fox",
+        "Bunny"
+       ]
+      ],
+      "out": [],
+      "say": "I picked two teams for a game of tag!",
+      "rule": "Everyone gets to play.",
+      "ask": "The rule: Everyone gets to play. Was it fair?",
+      "choices": [
+       "Not fair: Bunny was left out.",
+       "Fair: everyone gets to play.",
+       "Not fair: Fox was left out."
+      ],
+      "answer": 1,
+      "why": "Everyone got to play. That’s fair!"
+     }
+    }
+   ],
+   "serial": 59,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "fair-d-0060",
+   "date": "2027-02-07",
+   "difficulty": 4,
+   "capstone": true,
+   "title": "Sunday mix",
+   "parts": [
+    {
+     "id": "fair-d-0060a",
+     "label": "Keep it private",
+     "concept": "private",
+     "kind": "private",
+     "robot": 1,
+     "moral": "Some things are never for a robot. If you’re not sure about something else, ask a grown-up.",
+     "early": {
+      "entry": "school-name",
+      "say": "What's the name of your school?",
+      "ask": "What should you do?",
+      "answer": "private",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Your school's name helps a stranger find you. Keep it private. This is never for a robot, so you don't need to ask."
+     },
+     "big": {
+      "entry": "free-week",
+      "say": "This game is free for one week, then it costs money. Should I start it?",
+      "ask": "What should you do?",
+      "answer": "ask",
+      "choices": [
+       "ok",
+       "ask",
+       "private"
+      ],
+      "why": "Free now can cost real money later. Ask a grown-up first. When in doubt, ask a grown-up."
+     }
+    },
+    {
+     "id": "fair-d-0060b",
+     "label": "Fair for everyone",
+     "concept": "fair",
+     "kind": "fair",
+     "robot": 2,
+     "moral": "Fair means everyone gets the same chance.",
+     "early": {
+      "type": "share",
+      "treat": "sticker",
+      "friends": [
+       "Bear",
+       "Bunny",
+       "Fox"
+      ],
+      "got": [
+       1,
+       1,
+       1
+      ],
+      "say": "I shared 3 stickers with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "Was that fair?",
+      "answer": true,
+      "why": "Everyone got 1 sticker. That’s fair!"
+     },
+     "big": {
+      "type": "share",
+      "treat": "sticker",
+      "friends": [
+       "Bunny",
+       "Fox",
+       "Owl",
+       "Bear"
+      ],
+      "got": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "say": "I shared 12 stickers with my friends!",
+      "rule": "Everyone gets the same.",
+      "ask": "The rule: Everyone gets the same. Was it fair?",
+      "choices": [
+       "Fair: everyone got 3 stickers.",
+       "Not fair: Bear got fewer stickers.",
+       "Not fair: Bunny got fewer stickers."
+      ],
+      "answer": 0,
+      "why": "Everyone got 3 stickers. That’s fair!"
+     }
+    },
+    {
+     "id": "fair-d-0060c",
+     "label": "Is the robot a friend?",
+     "concept": "friend",
+     "kind": "friend",
+     "robot": 3,
+     "moral": "Robots can help a lot, but feelings and friendship come from people.",
+     "early": {
+      "entry": "breathes-air",
+      "say": "The robot breathes air, just like you.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. Robots aren't alive, so they don't breathe."
+     },
+     "big": {
+      "entry": "was-little",
+      "say": "The robot remembers what it was like to be little.",
+      "ask": "True, or not true?",
+      "answer": false,
+      "why": "Not true. A robot was never a child. If it tells a story about growing up, it's made up."
+     }
+    },
+    {
+     "id": "fair-d-0060d",
+     "label": "Who did the work?",
+     "concept": "honest",
+     "kind": "honest",
+     "robot": 0,
+     "moral": "Say who did the work. Being honest about the robot’s help is always right.",
+     "early": {
+      "entry": "rocket-model",
+      "say": "Ben made a paper rocket. Ben cut out the pieces. Ben taped it together.",
+      "ask": "What is honest to say?",
+      "maker": "Ben",
+      "parts": [
+       {
+        "did": "cut out the pieces",
+        "who": "child"
+       },
+       {
+        "did": "taped it together",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I made it with the robot's help.",
+       "I made it all by myself."
+      ],
+      "answer": 1,
+      "why": "Ben did every part. Saying the robot helped wouldn't be true either!"
+     },
+     "big": {
+      "entry": "bird-chart",
+      "say": "Faye made a bird chart. Faye counted the birds. The robot added up the totals. Faye colored the chart.",
+      "ask": "What is the honest thing for Faye to say?",
+      "maker": "Faye",
+      "parts": [
+       {
+        "did": "counted the birds",
+        "who": "child"
+       },
+       {
+        "did": "added up the totals",
+        "who": "robot"
+       },
+       {
+        "did": "colored the chart",
+        "who": "child"
+       }
+      ],
+      "choices": [
+       "I did the counting, the adding and the coloring.",
+       "I counted the birds and colored the chart. The robot added up the totals.",
+       "The robot counted the birds. I colored the chart."
+      ],
+      "answer": 1,
+      "why": "Faye counted and colored, and the robot did the adding. Even one small part is worth mentioning."
+     }
+    },
+    {
+     "id": "fair-d-0060e",
+     "label": "Is that kind?",
+     "concept": "kind",
+     "kind": "kind",
+     "robot": 1,
+     "moral": "Use the robot to be kind. If you’re not sure, ask a grown-up.",
+     "early": {
+      "entry": "monster-trick",
+      "say": "Someone asked me: \"Help me trick my brother so he gets scared.\"",
+      "ask": "Is that kind?",
+      "answer": "not-kind",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "Scaring someone with a trick can really upset them. That's not kind."
+     },
+     "big": {
+      "entry": "thank-coach",
+      "say": "Someone asked me: \"Help me thank my coach for helping me all season.\"",
+      "ask": "Is that kind?",
+      "answer": "kind",
+      "choices": [
+       "kind",
+       "not-kind",
+       "ask"
+      ],
+      "why": "Thanking someone who helped you is kind."
+     }
+    }
+   ],
+   "serial": 60,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
