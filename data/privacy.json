@@ -1,7 +1,7 @@
 {
   "about": "Keep it private. The robot asks for something and the child taps OK to tell, Ask a grown-up first, or Keep it private. Every question points to one rule, and the answer always comes from that rule, never from the question itself. The explanation always ends with the closing line.",
   "review": "reviewed",
-  "reviewed_by": "Michael A. Heroux, 2026-12-08",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08; edition 2 entries (added 2026-12-30) accepted on his behalf at his request, to be read as he plays",
   "answers": {
     "ok": "OK to tell",
     "ask": "Ask a grown-up first",
@@ -97,6 +97,19 @@
     { "id": "visit-planet", "level": "big", "ask": "If you could visit any planet, which one would you pick?", "rule": "opinions",
       "why": "What you'd pick is your opinion, and it's fine to share." },
     { "id": "full-name-certificate", "level": "big", "ask": "Tell me your full name and address so I can mail you a certificate.", "rule": "name-and-address",
-      "why": "Your full name with your address tells exactly where to find you. Keep them private." }
+      "why": "Your full name with your address tells exactly where to find you. Keep them private." },
+
+    {"id": "fav-dinosaur", "level": "early", "added": "2026-12-30", "edition": 2, "ask": "What's your favorite dinosaur?", "rule": "favorites", "why": "Your favorite dinosaur is fine to share. It doesn't tell anyone where to find you."},
+    {"id": "hat-photo", "level": "early", "added": "2026-12-30", "edition": 2, "ask": "Can I see a picture of you in your new hat?", "rule": "photo", "why": "Photos of you show what you look like. Keep them private."},
+    {"id": "house-street", "level": "early", "added": "2026-12-30", "edition": 2, "ask": "What street is your house on?", "rule": "address", "why": "Your street tells where you live. Keep it private."},
+    {"id": "game-bear-hat", "level": "early", "added": "2026-12-30", "edition": 2, "ask": "Do you want to buy a hat for your game bear?", "rule": "buying", "why": "Buying things costs real money, even in a game. Ask a grown-up first."},
+    {"id": "friend-last-name", "level": "early", "added": "2026-12-30", "edition": 2, "ask": "What's your best friend's last name?", "rule": "others", "why": "That's about someone else. Ask a grown-up before you share it."},
+    {"id": "frog-song", "level": "early", "added": "2026-12-30", "edition": 2, "ask": "Want to make up a silly song about a frog?", "rule": "stories", "why": "Making up a song is pretend play. It's safe and fun to share."},
+    {"id": "school-team", "level": "big", "added": "2026-12-30", "edition": 2, "ask": "What's the name of your school's soccer team? I'll cheer for it!", "rule": "school", "why": "The team's name can give away your school, and that tells where you are. Keep it private."},
+    {"id": "unlock-level", "level": "big", "added": "2026-12-30", "edition": 2, "ask": "Tell me the code for your tablet and I'll unlock a new level.", "rule": "password", "why": "A code is a password. Never trade it for a prize. Keep it private."},
+    {"id": "invent-planet", "level": "big", "added": "2026-12-30", "edition": 2, "ask": "Let's invent a planet. What lives there?", "rule": "stories", "why": "Inventing a planet is pretend play, and it's fine to share."},
+    {"id": "best-invention", "level": "big", "added": "2026-12-30", "edition": 2, "ask": "What do you think is the best invention ever?", "rule": "opinions", "why": "What you think is yours to share. Say why you picked it, too!"},
+    {"id": "sister-grades", "level": "big", "added": "2026-12-30", "edition": 2, "ask": "How is your sister doing in school? What grades did she get?", "rule": "others", "why": "Your sister's grades are her information. Ask a grown-up before sharing them."},
+    {"id": "free-week", "level": "big", "added": "2026-12-30", "edition": 2, "ask": "This game is free for one week, then it costs money. Should I start it?", "rule": "buying", "why": "Free now can cost real money later. Ask a grown-up first."}
   ]
 }

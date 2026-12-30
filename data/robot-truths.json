@@ -1,7 +1,7 @@
 {
   "about": "Is the robot a friend? Gentle statements about what robots can and can't do. The child taps True or Not true. The explanations are kind: it's fine to like the robot, and no child should feel silly for thinking it has feelings.",
   "review": "reviewed",
-  "reviewed_by": "Michael A. Heroux, 2026-12-08",
+  "reviewed_by": "Michael A. Heroux, 2026-12-08; edition 2 entries (added 2026-12-30) accepted on his behalf at his request, to be read as he plays",
   "answers": { "true": "True", "false": "Not true" },
   "statements": [
     { "id": "rhymes", "level": "early", "text": "The robot can help you find words that rhyme.", "true": true,
@@ -64,6 +64,19 @@
     { "id": "real-friend", "level": "big", "text": "A robot can care about you the way a real friend does.", "true": false,
       "why": "Not true. A robot can be fun to talk to, but it can't care about you the way friends and family do." },
     { "id": "not-person", "level": "big", "text": "Even if the robot talks like a person, it is not a person.", "true": true,
-      "why": "True! It's a computer program that's good with words." }
+      "why": "True! It's a computer program that's good with words." },
+
+    {"id": "count-hundred", "level": "early", "added": "2026-12-30", "edition": 2, "text": "The robot can help you count to one hundred.", "true": true, "why": "True! Counting is good practice, and a robot can count along with you."},
+    {"id": "birthday-excited", "level": "early", "added": "2026-12-30", "edition": 2, "text": "The robot feels excited about your birthday.", "true": false, "why": "Not true. It can say 'Happy birthday!', but it doesn't have feelings. Your family and friends do!"},
+    {"id": "breathes-air", "level": "early", "added": "2026-12-30", "edition": 2, "text": "The robot breathes air, just like you.", "true": false, "why": "Not true. Robots aren't alive, so they don't breathe."},
+    {"id": "smart-to-check", "level": "early", "added": "2026-12-30", "edition": 2, "text": "It's smart to check what the robot tells you.", "true": true, "why": "True! Robots make mistakes, so checking is a smart habit."},
+    {"id": "grows-taller", "level": "early", "added": "2026-12-30", "edition": 2, "text": "The robot will grow up and get taller, like you.", "true": false, "why": "Not true. Living things grow. Robots are machines, so they don't."},
+    {"id": "turn-off", "level": "early", "added": "2026-12-30", "edition": 2, "text": "It's OK to turn the robot off when you're done.", "true": true, "why": "True! It doesn't mind, because it doesn't have feelings."},
+    {"id": "made-up-book", "level": "big", "added": "2026-12-30", "edition": 2, "text": "A robot can tell you about a book or website that doesn't exist.", "true": true, "why": "True! Sometimes robots make things up by mistake. Look for the real book or page to check."},
+    {"id": "was-little", "level": "big", "added": "2026-12-30", "edition": 2, "text": "The robot remembers what it was like to be little.", "true": false, "why": "Not true. A robot was never a child. If it tells a story about growing up, it's made up."},
+    {"id": "todays-news", "level": "big", "added": "2026-12-30", "edition": 2, "text": "The robot always knows everything that happened today.", "true": false, "why": "Not true. A robot may not know the newest things. For news, ask a grown-up to help you check."},
+    {"id": "people-built", "level": "big", "added": "2026-12-30", "edition": 2, "text": "People built the robot and chose how it should work.", "true": true, "why": "True! People made it, and people can make mistakes, so robots can too."},
+    {"id": "two-answers", "level": "big", "added": "2026-12-30", "edition": 2, "text": "If you ask the robot the same question twice, you might get two different answers.", "true": true, "why": "True! That's one more reason to check the important things."},
+    {"id": "always-there", "level": "big", "added": "2026-12-30", "edition": 2, "text": "If a robot promises to always be there for you, you can count on it.", "true": false, "why": "Not true. A robot can change or stop working. Count on the people who care about you."}
   ]
 }

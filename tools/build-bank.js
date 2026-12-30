@@ -12,7 +12,7 @@
 //            thing to say is worked out from who did each part (data/honesty.json, reviewed).
 //   kind     Is that kind? (an extra kind: Sundays and Unlimited) From data/kindness.json (reviewed).
 //
-// The tables are small, so an entry can come up twice in the four weeks (Mike, 2026-12-09), never
+// The tables are small, so an entry can come up twice in an edition (Mike, 2026-12-09), never
 // twice in one round. Every answer is worked out here, then checked again by checkPuzzle() below.
 'use strict';
 const { readFileSync, writeFileSync } = require('node:fs');
@@ -29,8 +29,12 @@ const WEEKS = 4;
 // Rounds laid out before launch day are held, not dropped: they keep their weekday and are played in
 // the week after the launch bank (LAUNCH_WEEKS weeks). Weeks added later go after that week.
 const LAUNCH_WEEKS = 4;
+// Edition 2: 32 more days, from Thursday 2027-01-07 (the day after the held rounds) through Sunday
+// 2027-02-07. It is made after edition 1, with a seed of its own, so edition 1 never changes. Table
+// entries marked "edition": 2 come up only here, up to twice; edition 1's come back once.
+const EDITION_2 = { seed: 20270107, first: '2027-01-07', weeks: [4, 5, 6, 7, 8] };
 const UNLIMITED_PER_LEVEL = 50;
-const USES = 2; // how many times one table entry may come up in the bank, per level
+const USES = 2; // how many times one table entry may come up in an edition, per level
 const LEVELS = ['early', 'big'];
 const LEVEL_NUMBER = { early: 1, big: 2 };
 const WORD_LIMIT = { early: 20, big: 35 };
@@ -100,13 +104,29 @@ function queueFor(kind, level) {
   const key = `${kind}:${level}`;
   if (!queues[key]) {
     const [table, field] = TABLES[kind];
-    const items = table[field].filter((x) => x.level === level).map((x) => x.id);
+    const items = table[field].filter((x) => x.level === level && x.edition !== 2).map((x) => x.id);
     const first = shuffle(items);
     let second;
     do second = shuffle(items); while (second.slice(0, 4).some((id) => first.slice(-4).includes(id)));
     queues[key] = [...first, ...second].slice(0, items.length * USES);
   }
   return queues[key];
+}
+// Edition 2's order: its new entries twice, then earlier ones once to fill, never within five of
+// each other.
+function queueEdition2(kind, level, need) {
+  const [table, field] = TABLES[kind];
+  const mine = table[field].filter((x) => x.level === level);
+  const fresh = mine.filter((x) => x.edition === 2).map((x) => x.id);
+  const times = need >= USES * fresh.length ? USES : 1; // once is plenty for a kind that comes up only on Sundays
+  const old = shuffle(mine.filter((x) => x.edition !== 2).map((x) => x.id)).slice(0, need - times * fresh.length);
+  const all = [...Array(times).fill(fresh).flat(), ...old];
+  if (all.length !== need) throw new Error(`Edition 2 needs ${need} ${level} ${kind} entries and has ${all.length}`);
+  for (let tries = 0; tries < 20000; tries++) {
+    const q = shuffle(all);
+    if (q.every((id, i) => !q.slice(Math.max(0, i - 4), i).includes(id))) return q;
+  }
+  throw new Error(`Could not space out the ${level} ${kind} entries`);
 }
 const left = (kind, level) => (TABLES[kind] ? queueFor(kind, level).length : Infinity);
 const nextEntry = (kind, level) => {
@@ -307,6 +327,22 @@ function build() {
   const held = daily.splice(0, daily.findIndex((p) => Fables.dayNumber(p.date) >= Fables.dayNumber(LAUNCH_DAY)));
   daily.push(...held.map((p) => ({ ...p, date: Fables.addDays(p.date, 7 * LAUNCH_WEEKS) })));
   daily.sort((a, b) => Fables.dayNumber(a.date) - Fables.dayNumber(b.date));
+  // Edition 2, after everything in edition 1 is made.
+  R = rng(EDITION_2.seed);
+  const plan = [];
+  for (const w of EDITION_2.weeks) {
+    const week = [...KINDS, ...WEEKEND[w % WEEKEND.length]];
+    for (let d = 0; d < 7; d++) {
+      const date = Fables.addDays(FIRST_MONDAY, 7 * w + d);
+      if (Fables.dayNumber(date) < Fables.dayNumber(EDITION_2.first)) continue;
+      plan.push({ date, d, sunday: d === 6, title: d === 6 ? 'Sunday mix' : LABEL[week[d]], kinds: d === 6 ? [...KINDS, ...EXTRA] : [week[d], week[d], week[d]] });
+    }
+  }
+  const asked = plan.flatMap((x) => x.kinds);
+  for (const kind of Object.keys(TABLES)) for (const l of LEVELS) queues[`${kind}:${l}`] = queueEdition2(kind, l, asked.filter((k) => k === kind).length);
+  for (const { date, d, sunday, title, kinds } of plan) {
+    daily.push({ date, difficulty: 1 + d * 0.5, capstone: sunday, title, parts: kinds.map((k) => part(k, robotTurn++ % ROBOTS.length)) });
+  }
   const numbered = Fables.assignSerials(daily).map((p) => {
     const id = `fair-d-${String(p.serial).padStart(4, '0')}`;
     return { id, ...p, parts: p.parts.map((q, k) => ({ id: `${id}${'abcde'[k]}`, ...q })) };
@@ -337,10 +373,12 @@ function allProblems(bank) {
     }
   }
   for (const p of bank.unlimited) each(p, p.id);
-  // No table entry more than twice per level, anywhere in the bank.
+  // No table entry more than twice per level in an edition.
   const uses = new Map();
-  for (const p of [...bank.daily.flatMap((d) => d.parts), ...bank.unlimited]) for (const l of LEVELS) if (p[l]?.entry) {
-    const k = `${p.kind}:${p[l].entry}:${l}`;
+  const editionOf = (d) => (Fables.dayNumber(d.date) >= Fables.dayNumber(EDITION_2.first) ? 2 : 1);
+  const parts = [...bank.daily.flatMap((d) => d.parts.map((p) => [p, editionOf(d)])), ...bank.unlimited.map((p) => [p, 1])];
+  for (const [p, edition] of parts) for (const l of LEVELS) if (p[l]?.entry) {
+    const k = `${p.kind}:${p[l].entry}:${l}:edition ${edition}`;
     uses.set(k, (uses.get(k) ?? 0) + 1);
   }
   for (const [k, n] of uses) if (n > USES) out.push(`${k} comes up ${n} times`);
@@ -357,7 +395,7 @@ function committedBank() {
   }
 }
 
-module.exports = { build, checkPuzzle, allProblems, honest, storyText, fairOf, LEVELS, KINDS, EXTRA, WORD_LIMIT, MORAL, LABEL, USES, FIRST_MONDAY, LAUNCH_DAY };
+module.exports = { build, checkPuzzle, allProblems, honest, storyText, fairOf, LEVELS, KINDS, EXTRA, WORD_LIMIT, MORAL, LABEL, USES, EDITION_2, FIRST_MONDAY, LAUNCH_DAY };
 
 if (require.main === module) {
   const bank = build();
