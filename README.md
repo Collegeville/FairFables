@@ -4,6 +4,10 @@ A daily puzzle for children, about ages 5 to 12, and younger with a grown-up rea
 
 > **Spoiler notice:** the puzzles and their answers are open content, and you're welcome to browse them. Reading ahead will spoil your own fun, so play first: [play FairFables](https://collegeville.github.io/FairFables/).
 
+## Status: live
+
+FairFables went live with its first daily puzzle on 2026-12-10. As of 2026-12-30 it has four weeks of daily puzzles (28 days, **through 2027-01-06**) and 100 Unlimited puzzles, each at both levels. When the daily puzzles run out, FablesCore replays the collection until new weeks are added.
+
 ## How it plays
 
 Each day has a round of three puzzles of one kind; Sunday has one of each of the five. Monday to Thursday are the four main kinds in order, and Friday and Saturday repeat two of them, rotating weekly. Unlimited has more of every kind.
@@ -30,7 +34,7 @@ The tables are small on purpose, so each entry can come up at most twice in the 
 
 ## Publishing
 
-`.github/workflows/publish.yml` runs just after midnight US Central every day, on every push to `main`, and on demand. It runs the tests, builds `dist/` with `tools/build-site.js`, and deploys to GitHub Pages. Only daily puzzles through today are published. After the first publish, copy the bank into `test/fixtures/bank-v1.json` so later editions can never change a published puzzle.
+`.github/workflows/publish.yml` runs just after midnight US Central every day, on every push to `main`, and on demand. It runs the tests, builds `dist/` with `tools/build-site.js`, and deploys to GitHub Pages. Only daily puzzles through today are published. **Still to do:** the first edition is published but not pinned yet. Copy the bank into `test/fixtures/bank-v1.json` before adding weeks, so later editions can never change a published puzzle (the test that checks this is skipped until then).
 
 ## FablesCore
 
